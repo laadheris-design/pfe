@@ -1,0 +1,649 @@
+% ============================================================
+%  PROJET N°2 — DIAR AL BAHR
+%  Appartement témoin — Résidence Gergesse
+%  Rapport de stage — ESSTED / Nuance d'Intérieur 2025-2026
+%  Réalisé par : Sirine Laadheri
+% ============================================================
+
+% ── PACKAGES SUPPLÉMENTAIRES (à ajouter dans le préambule si pas déjà présents) ──
+% \usepackage{pgfplots}
+% \pgfplotsset{compat=1.18}
+% \usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds}
+
+\chapter{DIAR AL BAHR}
+\localtableofcontents
+\fancyfoot[CE,CO]{\thepage}
+
+% ── BANDEAU D'IDENTITÉ DU PROJET ──────────────────────────────────────────
+\vspace{0.6cm}
+\begin{tcolorbox}[
+  colback=nuanceDark,
+  colframe=nuancePrimary,
+  arc=4mm,
+  boxrule=1.5pt,
+  left=10pt, right=10pt, top=8pt, bottom=8pt
+]
+\begin{center}
+  {\color{nuancePrimary}\fontsize{11}{14}\bfseries PROJET N°2}\\[4pt]
+  {\color{white}\fontsize{9}{12}\normalfont
+    Résidence~: \textbf{DIAR AL BAHR} \quad|\quad
+    Localisation~: \textbf{Gergesse, Tunisie} \quad|\quad
+    Typologie~: \textbf{Appartement témoin — Résidentiel luxe}
+  }
+\end{center}
+\end{tcolorbox}
+\vspace{0.5cm}
+
+% =============================================================================
+\newpage
+\section*{Présentation générale du projet}
+\addcontentsline{toc}{section}{Présentation générale du projet}
+% =============================================================================
+
+Le projet \textbf{Diar Al Bahr} est un appartement témoin situé au sein d'une
+résidence à \textbf{Gergesse}. Dans le cadre de cette mission, j'ai reçu les
+plans d'aménagement de l'ensemble de la résidence, puis j'ai sélectionné un
+appartement afin de le développer en tant qu'\textbf{appartement témoin}
+destiné à valoriser la résidence auprès des futurs acquéreurs.
+
+Ce logement devait refléter un \textbf{caractère luxueux} tout en adoptant
+une \textbf{ambiance méditerranéenne authentique}, conjuguant élégance
+contemporaine et chaleur des matériaux naturels typiques de ce registre.
+
+% ── FICHE SIGNALÉTIQUE ────────────────────────────────────────────────────
+\begin{tcolorbox}[nuancebox, title={Fiche signalétique du projet}]
+
+\renewcommand{\arraystretch}{1.2}
+\small
+
+\begin{tabular}{@{} l l @{}}
+
+\textbf{\color{nuanceDark}Intitulé} & Conception d'un appartement témoin \\
+\hline
+
+\textbf{\color{nuanceDark}Résidence} & DIAR AL BAHR \\
+\hline
+
+\textbf{\color{nuanceDark}Localisation} & Gergesse, Tunisie \\
+\hline
+
+\textbf{\color{nuanceDark}Agence} & Nuance d'Intérieur — Anissa Hached \\
+\hline
+
+\textbf{\color{nuanceDark}Typologie spatiale} & Résidentiel — Appartement luxe \\
+\hline
+
+\textbf{\color{nuanceDark}Concept directeur} & Méditerranéen contemporain \\
+\hline
+
+\textbf{\color{nuanceDark}Logiciels utilisés} & AutoCAD · 3DS Max \\
+\hline
+
+\textbf{\color{nuanceDark}Livrables produits} & Plans techniques · Mood board · Rendus 3D (2 propositions) \\
+
+\end{tabular}
+
+\end{tcolorbox}
+
+% =============================================================================
+\newpage
+\section{Phase de cadrage — Brief et orientations}
+% =============================================================================
+
+\subsection{Contexte et brief du projet}
+
+\begin{tcolorbox}[nuancebox, title={Brief reçu de l'équipe}]
+Suite à la réception des plans d'aménagement de la résidence DIAR AL BAHR,
+il m'a été confié de sélectionner et de développer un appartement représentatif
+comme \textbf{appartement témoin}. Celui-ci doit incarner le positionnement
+haut de gamme de la résidence tout en reflétant fidèlement l'identité
+méditerranéenne du projet.
+
+Les deux exigences fondamentales du brief sont :
+\begin{itemize}
+  \item Un \textbf{niveau de finition luxueux} : matériaux nobles, détails
+        soignés, rendu 3D de haute qualité.
+  \item Une \textbf{ambiance méditerranéenne affirmée} : tons naturels et
+        chauds, textures organiques, luminosité généreuse, référence aux
+        architectures du bassin méditerranéen.
+\end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4cm}
+
+% ── SCHÉMA CONCEPT MÉDITERRANÉEN ─────────────────────────────────────────
+\begin{center}
+\begin{tikzpicture}[
+  mot/.style={
+    ellipse, minimum width=3cm, minimum height=1cm,
+    text width=2.8cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fl/.style={thick, color=nuancePrimary!70}
+]
+  % Centre
+  \node[
+    circle, minimum size=2.8cm,
+    fill=nuancePrimary, draw=nuanceDark, line width=1.5pt,
+    font=\bfseries\small\color{nuanceDark}, align=center
+  ] (c) at (0,0) {Concept\\Méditerranéen\\Luxe};
+
+  % Mots-clés autour
+  \node[mot] (m1) at (0,    3.5) {Lumière naturelle};
+  \node[mot] (m2) at (3.5,  2)   {Matériaux naturels\\bois · pierre};
+  \node[mot] (m3) at (3.5, -2)   {Tons chauds\\beige · sable · lin};
+  \node[mot] (m4) at (0,   -3.5) {Ouverture sur\\l'extérieur};
+  \node[mot] (m5) at (-3.5,-2)   {Formes organiques\\et courbes douces};
+  \node[mot] (m6) at (-3.5, 2)   {Élégance\\contemporaine};
+
+  \foreach \m in {m1,m2,m3,m4,m5,m6}
+    \draw[fl] (\m) -- (c);
+\end{tikzpicture}
+\end{center}
+
+% =============================================================================
+\newpage
+\section{Phase 2D — Plans techniques}
+% =============================================================================
+
+Suite à la sélection de l'appartement, un membre de l'équipe m'a demandé de
+réaliser les \textbf{plans techniques} complets du logement. Après une phase
+de correction et de validation, ces plans ont constitué la base de travail
+pour la modélisation 3D.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.5\textwidth]{K.pdf}};
+\end{tikzpicture}
+\caption{Coupe d'aménagement de la cuisine — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{2DB.pdf}};
+\end{tikzpicture}
+\caption{L'appartement sélectionnée — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{1DB.pdf}};
+\end{tikzpicture}
+\caption{Coupe d'aménagement de la cuisine — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{2DB.pdf}};
+\end{tikzpicture}
+\caption{Coupe d'aménagement de la cuisine — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{3DB.pdf}};
+\end{tikzpicture}
+\caption{Plan prise  — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{4DB.pdf}};
+\end{tikzpicture}
+\caption{Coupe d'aménagement de la cuisine — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{5DB.pdf}};
+\end{tikzpicture}
+\caption{Coupe d'aménagement de la cuisine — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+% ── PROCESSUS 2D ─────────────────────────────────────────────────────────
+\vspace{0.4cm}
+\begin{center}
+\begin{tikzpicture}[
+  etape/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=2.8cm, minimum height=1.1cm,
+    text width=2.6cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary, line width=1.5pt}
+]
+  \node[etape] (e1) at (0,0)     {Réception des plans résidence};
+  \node[etape] (e2) at (3.8,0)   {Sélection de l'appartement};
+  \node[etape] (e3) at (7.6,0)   {Plans techniques};
+  \node[etape] (e4) at (11.4,0)  {Correction \& validation};
+
+  \draw[fl] (e1)--(e2);
+  \draw[fl] (e2)--(e3);
+  \draw[fl] (e3)--(e4);
+
+  \node[font=\tiny\color{nuanceGray}, below=4pt of e1] {Données de la résidence};
+  \node[font=\tiny\color{nuanceGray}, below=4pt of e2] {Appartement témoin};
+  \node[font=\tiny\color{nuanceGray}, below=4pt of e3] {AutoCAD};
+  \node[font=\tiny\color{nuanceGray}, below=4pt of e4] {Équipe Nuance};
+\end{tikzpicture}
+\end{center}
+\vspace{0.5cm}
+
+% ── COUPE CUISINE ─────────────────────────────────────────────────────────
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.92\textwidth]{CUISINE D1.png}};
+\end{tikzpicture}
+\caption{Coupe d'aménagement de la cuisine — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+
+% =============================================================================
+\newpage
+
+% =============================================================================
+\newpage
+\section{Phase 3D — Processus de conception}
+% =============================================================================
+
+\subsection{Première proposition — Rendu initial}
+
+La modélisation 3D a été engagée à partir des plans validés et de la
+planche d'ambiance. Le \textbf{premier rendu}, bien que jugé techniquement
+satisfaisant en termes de qualité graphique, a été évalué comme
+\textbf{trop moderne} par l'équipe : l'ambiance méditerranéenne recherchée
+n'était pas suffisamment affirmée.
+
+% ── SCHÉMA FEEDBACK / ITÉRATION ───────────────────────────────────────────
+\vspace{0.4cm}
+\begin{center}
+\begin{tikzpicture}[
+  bloc/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3.5cm, minimum height=1.2cm,
+    text width=3.3cm, align=center,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fl/.style={->, thick, line width=1.5pt}
+]
+  \node[bloc, fill=nuanceLight, draw=nuancePrimary] (b1) at (0,0)
+    {Rendu 3D\\Proposition 1};
+
+  \node[bloc,
+    fill=red!8, draw=red!50, line width=1pt,
+    font=\small\color{red!70!black}
+  ] (b2) at (5.5,0)
+    {\textbf{Retour équipe}\\Trop moderne\\Méditerranéen insuffisant};
+
+  \node[bloc, fill=nuanceLight, draw=nuancePrimary] (b3) at (11,0)
+    {Retravail\\du concept};
+
+  \node[bloc,
+    fill=green!8, draw=green!50!black, line width=1pt,
+    font=\small\color{green!40!black}
+  ] (b4) at (5.5,-2.5)
+    {\textbf{Proposition 2}\\Ambiance méditerranéenne\\validée ✓};
+
+  \draw[fl, color=nuancePrimary] (b1)--(b2);
+  \draw[fl, color=red!50] (b2)--(b3);
+  \draw[fl, color=green!50!black] (b3)--(b4);
+\end{tikzpicture}
+\end{center}
+\vspace{0.4cm}
+
+% ── RENDUS PROPOSITION 1 ─────────────────────────────────────────────────
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\node[draw=nuancePrimary, line width=2.5pt, inner sep=5mm]{
+\begin{minipage}{0.95\textwidth}
+\centering
+
+\begin{tabular}{@{}p{0.48\textwidth}@{\hspace{0.04\textwidth}}p{0.48\textwidth}@{}}
+  % ====== LIGNE 1 ======
+  \includegraphics[width=\linewidth]{SALON D1.png}
+  &
+  \includegraphics[width=\linewidth]{CUISINE D1.png}
+  \\[0.4cm]
+  % ====== LIGNE 2 ======
+  \includegraphics[width=\linewidth]{CHAMBRE D1.png}
+  &
+  \begin{minipage}[b]{\linewidth}
+  \raggedright
+  \textbf{Analyse du concept}
+  \vspace{0.3cm}
+
+  Cette composition met en valeur la continuité entre les espaces de vie.
+  Le salon s'ouvre sur une cuisine fonctionnelle, tandis que la chambre garantit une intimité optimale.
+  L'ensemble propose une lecture fluide des volumes, avec une attention particulière portée à la lumière naturelle et aux matériaux utilisés dans le projet DIAR AL BAHR.
+  \end{minipage}
+  \\
+\end{tabular}
+
+\end{minipage}
+};
+\end{tikzpicture}
+\caption{Planche 3D — Organisation des espaces (DIAR AL BAHR)}
+\label{fig:grid_2x2_text}
+\end{figure}
+% =============================================================================
+\newpage
+\subsection{Deuxième proposition — Intégration des codes méditerranéens}
+% =============================================================================
+
+Suite aux retours de l'équipe, j'ai \textbf{retravaillé l'ensemble du projet}
+afin d'intégrer plus fidèlement les codes méditerranéens tout en maintenant
+la qualité graphique du rendu. Les principaux ajustements ont porté sur :
+
+\vspace{0.3cm}
+\begin{tcolorbox}[nuancebox, title={Modifications apportées — Proposition 2}]
+\begin{itemize}
+  \item \textbf{Palette chromatique :} passage vers des tons plus chauds —
+        beige, sable, lin — avec des touches de bleu méditerranéen en
+        éléments décoratifs.
+  \item \textbf{Matériaux :} introduction de bois clair à grain naturel,
+        de pierre apparente et de textiles texturés.
+  \item \textbf{Mobilier :} remplacement des lignes trop épurées par des
+        formes plus organiques et des courbes douces évocatrices du style
+        méditerranéen.
+  \item \textbf{Éclairage :} travail sur une lumière plus chaude et
+        diffuse, renforcant la sensation de confort et d'intimité.
+\end{itemize}
+\end{tcolorbox}
+\vspace{0.3cm}
+
+
+
+Avant d'engager la modélisation 3D, j'ai élaboré une \textbf{planche
+d'ambiance} pour définir l'identité visuelle de l'appartement témoin.
+Elle traduit le concept méditerranéen en une sélection cohérente de
+matériaux, de textures, de couleurs et de mobilier.
+
+\begin{tcolorbox}[infoline]
+\small
+\textbf{Palette retenue :}\quad
+Tons sable · Blanc cassé · Bois clair · Pierre naturelle ·
+Textiles lin · Touches de bleu méditerranéen
+\end{tcolorbox}
+\vspace{0.3cm}
+ 
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.8\textwidth]{MDBRD BGH.jpeg}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+
+% ── TABLEAU COMPARATIF ────────────────────────────────────────────────────
+\begin{tcolorbox}[infoline]
+\small\centering
+\textbf{Comparaison des deux propositions}
+\end{tcolorbox}
+\section{Planche d'ambiance}
+% =============================================================================
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{>{\bfseries}p{3.5cm} p{5.5cm} p{5.5cm}}
+\hline
+\textbf{Critère}      & \textbf{Proposition 1}           & \textbf{Proposition 2 ✓} \\
+\hline
+Style général         & Contemporain / Minimaliste       & Méditerranéen contemporain \\
+\hline
+Palette               & Tons neutres froids              & Tons chauds — sable, lin \\
+\hline
+Matériaux             & Surfaces lisses dominantes       & Bois, pierre, textiles naturels \\
+\hline
+Ambiance lumineuse    & Éclairage froid et direct        & Lumière chaude et diffuse \\
+\hline
+Validation client     & \textcolor{red!70!black}{Non validé}  & \textcolor{green!50!black}{\textbf{Validé ✓}} \\
+\hline
+\end{tabular}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.9\textwidth]{SALLL.png}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.9\textwidth]{cuiiiii f.png}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.9\textwidth]{pp.png}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\vspace{0.6cm}
+
+\begin{figure}[H]
+\centering
+
+\begin{tikzpicture}
+  \node[
+    draw=nuancePrimary,
+    line width=4pt,
+    inner sep=4mm
+  ] (img1) at (0,0)
+  {\includegraphics[width=0.45\textwidth]{CH F.png}};
+
+  \node[
+    draw=nuancePrimary,
+    line width=4pt,
+    inner sep=4mm
+  ] (img2) at (8,0)
+  {\includegraphics[width=0.45\textwidth]{CH O.png}};
+
+  % Label image 1
+  \node[
+    fill=nuancePrimary,
+    draw=nuanceDark,
+    line width=1pt,
+    rounded corners=3pt,
+    font=\bfseries\small\color{nuanceDark},
+    inner sep=4pt
+  ] at (0,-3.2) {PROPOSITION VALIDÉE ✓};
+
+  % Label image 2
+  \node[
+    fill=nuancePrimary,
+    draw=nuanceDark,
+    line width=1pt,
+    rounded corners=3pt,
+    font=\bfseries\small\color{nuanceDark},
+    inner sep=4pt
+  ] at (8,-3.2) {PROPOSITION VALIDÉE ✓};
+
+\end{tikzpicture}
+
+\caption{Rendus 3D — Chambre, Propositions validées (DIAR AL BAHR)}
+\label{fig:3d_chambre_final}
+
+\end{figure}
+\clearpage
+\section{Analyse critique}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.8\textwidth]{SDD.png}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+
+\begin{minipage}{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+  \node[
+    draw=nuancePrimary,
+    line width=2.5pt,
+    inner sep=3mm
+  ]{
+    \includegraphics[width=\textwidth]{CH 1F1.png}
+  };
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:ambiance1}
+\end{minipage}
+\hfill
+\begin{minipage}{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+  \node[
+    draw=nuancePrimary,
+    line width=2.5pt,
+    inner sep=3mm
+  ]{
+    \includegraphics[width=\textwidth]{CH 1CO1.png}
+  };
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:ambiance2}
+\end{minipage}
+
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.8\textwidth]{BATH F.png}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.8\textwidth]{BATH 2 OO.png}};
+\end{tikzpicture}
+\caption{Planche d'ambiance — DIAR AL BAHR}
+\label{fig:coupe_cuisine}
+\end{figure}
+
+%=============================================================================
+
+\subsection{Apports personnels}
+
+Ce projet m'a offert une expérience précieuse dans la gestion d'un processus
+de conception itératif. La réception d'un retour négatif sur ma première
+proposition — malgré sa qualité technique — m'a appris à \textbf{subordonner
+mes préférences esthétiques aux exigences du brief} et à m'adapter rapidement
+aux orientations de l'équipe.
+
+La double contrainte — luxe et authenticité méditerranéenne — a constitué
+un défi stimulant, m'amenant à approfondir mes références culturelles et
+architecturales propres au bassin méditerranéen.
+
+\subsection{Contraintes rencontrées et solutions adoptées}
+
+\vspace{0.3cm}
+\begin{tcolorbox}[nuancebox, title={Contraintes \& solutions}]
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{>{\bfseries}p{6cm} p{7.5cm}}
+  \textbf{Contrainte}                  & \textbf{Solution adoptée} \\
+  \hline
+  Équilibre luxe / authenticité méditerranéenne
+    & Recherche approfondie de références · sélection de mobilier haut
+      de gamme à connotation méditerranéenne \\
+  \hline
+  Coordination avec les autres intervenants (architectes, ingénieurs)
+    & Communication régulière entre les intervenants \\
+  \hline
+  {Créer un style méditerranéen sobre et universel pour un appartement témoin.}
+    & {Adopter une version épurée du style méditerranéen avec des matériaux naturels et une palette neutre.} \\
+\end{tabular}
+\end{tcolorbox}
+
+\subsection{Évaluation des résultats}
+
+La deuxième proposition a été \textbf{validée par l'équipe}, confirmant
+que les ajustements apportés répondaient fidèlement aux attentes du brief.
+Ce projet m'a démontré l'importance de la capacité d'écoute et d'adaptation
+dans le processus de conception professionnelle, ainsi que la valeur de
+l'itération comme outil d'amélioration continue.
+
+% =============================================================================
+\section{Synthèse du projet}
+% =============================================================================
+
+\vspace{0.3cm}
+
+% ── SCHÉMA BILAN COMPÉTENCES ──────────────────────────────────────────────
+\begin{center}
+\begin{tikzpicture}[
+  comp/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3.8cm, minimum height=1.1cm,
+    text width=3.6cm, align=center,
+    fill=nuancePrimary!20, draw=nuancePrimary, line width=1pt,
+    font=\small\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary}
+]
+
+% Centre
+\node[
+  rectangle, rounded corners=4pt,
+  fill=nuanceDark, draw=nuancePrimary, line width=1.5pt,
+  font=\bfseries\small\color{nuancePrimary},
+  minimum width=4cm, minimum height=1.3cm,
+  align=center
+] (c) at (0,0) {Compétences\\développées};
+
+% Blocs
+\node[comp] (a) at (-5.2,  2.2) {\textbf{Technique}\\Plans AutoCAD · Rendu 3DS Max};
+\node[comp] (b) at ( 5.2,  2.2) {\textbf{Itération}\\Intégrer les retours\\et réviser rapidement};
+\node[comp] (d) at (-5.2, -2.2) {\textbf{Culture du projet}\\Codes méditerranéens\\Ambiance luxe};
+\node[comp] (e) at ( 5.2, -2.2) {\textbf{Communication}\\Lire un brief · Répondre\\aux attentes équipe};
+
+% Flèches centre → extérieurs
+\draw[fl] (c) -- (a);
+\draw[fl] (c) -- (b);
+\draw[fl] (c) -- (d);
+\draw[fl] (c) -- (e);
+
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.4cm}
+Ce projet, mené en deux étapes de conception, illustre la réalité du travail
+en agence : la qualité technique ne suffit pas — c'est l'\textbf{adéquation
+au concept et aux attentes du client} qui valide un projet. L'appartement
+témoin DIAR AL BAHR constitue ainsi une référence importante dans mon
+parcours de stagiaire, témoignant de ma capacité à progresser et à m'adapter.
+

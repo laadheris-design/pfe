@@ -1,0 +1,405 @@
+% ============================================================
+%  PROJET N°5 — DEUXIÈME AGENCE DE MICRO-CRÉDIT — LE KRAM
+%  Rapport de stage — ESSTED / Nuance d'Intérieur 2025-2026
+%  Réalisé par : Sirine Laadheri
+% ============================================================
+
+\chapter*{Deuxième Agence de Micro-Crédit — Le Kram}
+\fancyfoot[CE,CO]{\thepage}
+
+% ── BANDEAU D'IDENTITÉ ────────────────────────────────────────────────────
+\begin{tcolorbox}[
+  colback=nuanceDark, colframe=nuancePrimary,
+  arc=6mm, boxrule=2.2pt,
+  left=30pt, right=30pt, top=28pt, bottom=28pt
+]
+\begin{center}
+  {\color{nuancePrimary}\fontsize{17}{20}\bfseries PROJET N°3}\\[10pt]
+  {\color{white}\fontsize{12}{15}\normalfont
+    Projet~: \textbf{Agence de micro-crédit} \quad|\quad
+    Localisation~: \textbf{Le Kram, Tunis} \quad|\quad
+    Livrables~: \textbf{Plans techniques · Espaces 3D}
+  }
+\end{center}
+\end{tcolorbox}
+
+% =============================================================================
+\newpage
+\section{Présentation générale du projet}
+\addcontentsline{toc}{section}{Présentation générale du projet}
+% =============================================================================
+
+Ce projet concerne l'aménagement intérieur d'une \textbf{deuxième agence de
+micro-crédit}, implantée dans le quartier du Kram à Tunis. Il s'inscrit dans
+la continuité de la mission réalisée pour la première agence, située en
+centre-ville, et répond à la même demande du client : concevoir un espace
+de services financiers de proximité, à la fois fonctionnel, accueillant et
+en rupture avec les codes traditionnels des structures administratives.
+
+À la différence du premier projet, dont le dossier complet — plans techniques
+et rendus 3D — avait été intégralement livré, \textbf{l'approche adoptée pour
+cette seconde agence a été plus ciblée}. En raison des contraintes de temps
+liées à la conduite simultanée de plusieurs missions au sein de l'agence,
+la mission a principalement porté sur la \textbf{réalisation des plans
+techniques d'aménagement} ainsi que sur la \textbf{modélisation 3D de
+certains espaces spécifiques}. Cette organisation a permis de répondre aux
+exigences du client dans les délais impartis, tout en maintenant un niveau
+de qualité conforme aux standards de l'agence Nuance d'Intérieur.
+
+% ── FICHE SIGNALÉTIQUE ────────────────────────────────────────────────────
+\begin{tcolorbox}[nuancebox, title={Fiche signalétique du projet}]
+
+\renewcommand{\arraystretch}{1.3}
+\small
+
+\begin{tabular}{p{5cm} p{8cm}}
+
+\textbf{Intitulé} & Aménagement d'une agence de micro-crédit \\ \hline
+\textbf{Localisation} & Le Kram, Tunis \\ \hline
+\textbf{Organisme client} & Agence de micro-crédit [Nom de l'agence] \\ \hline
+\textbf{Référence projet} & Suite du projet agence centre-ville \\ \hline
+\textbf{Typologie spatiale} & Espace tertiaire — services financiers de proximité \\ \hline
+\textbf{Livrables produits} & Plans techniques d'aménagement · Modélisation 3D partielle \\ \hline
+\textbf{Logiciels utilisés} & AutoCAD · 3DS Max \\ \hline
+\textbf{Suivi interne} & Madame Wissal Hidri — collaboratrice Nuance d'Intérieur \\ \hline
+
+\end{tabular}
+
+\end{tcolorbox}
+
+% =============================================================================
+\newpage
+\section{Contexte et déroulement de la mission}
+% =============================================================================
+
+\subsection{Situation par rapport au premier projet}
+
+Ce projet constitue le second volet d'une série de missions confiées par le
+même client, spécialisé dans le secteur du micro-crédit. Le tableau ci-dessous
+synthétise les principales différences entre les deux agences traitées :
+
+\vspace{0.3cm}
+\begin{tcolorbox}[infoline]
+\small\centering
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{>{\bfseries}p{4cm} p{4.5cm} p{4.5cm}}
+  \textbf{Critère}      & \textbf{Agence 1 — Centre-ville} & \textbf{Agence 2 — Le Kram} \\
+  \hline
+  Livrables             & Plans + 3D complet               & Plans + 3D partiel \\
+  \hline
+  Contexte              & Mission principale               & Mission en continuité \\
+  \hline
+  Contraintes           & Brief initial, budget maîtrisé   & Contraintes de temps \\
+  \hline
+  Révisions             & Plusieurs allers-retours         & Correction majeure \\
+  \hline
+  Suivi                 & Mme Anissa · M. Aala             & Mme Wissal Hidri \\
+\end{tabular}
+\end{tcolorbox}
+\vspace{0.4cm}
+
+\subsection{Processus de travail}
+
+La mission s'est déroulée en deux phases distinctes, rythmées par les échanges
+avec le client et les retours de l'équipe :
+
+\vspace{0.3cm}
+% ── SCHÉMA PROCESSUS ──────────────────────────────────────────────────────
+\begin{center}
+\begin{tikzpicture}[
+  etape/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=2.7cm, minimum height=1.2cm,
+    text width=2.5cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  retour/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=2.7cm, minimum height=1.2cm,
+    text width=2.5cm, align=center,
+    fill=red!6, draw=red!40, line width=1pt,
+    font=\small\color{red!70!black}
+  },
+  valide/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=2.7cm, minimum height=1.2cm,
+    text width=2.5cm, align=center,
+    fill=green!6, draw=green!50!black, line width=1pt,
+    font=\small\color{green!40!black}
+  },
+  fl/.style={->, thick, color=nuancePrimary, line width=1.5pt},
+  flr/.style={->, thick, color=red!50, line width=1.5pt},
+  flv/.style={->, thick, color=green!50!black, line width=1.5pt}
+]
+  \node[etape] (e1) at (0,0)    {Réception\\du plan\\de base};
+  \node[etape] (e2) at (3.4,0)  {Conception\\Proposition 1};
+  \node[retour](e3) at (6.8,0)  {\textbf{Retour client}\\Espace exclu\\identifié};
+  \node[etape] (e4) at (10.2,0) {Révision\\Proposition 2};
+  \node[valide](e5) at (13.6,0) {\textbf{Livraison}\\Dossier\\finalisé ✓};
+  \draw[fl]  (e1)--(e2);
+  \draw[fl]  (e2)--(e3);
+  \draw[flr] (e3)--(e4);
+  \draw[flv] (e4)--(e5);
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e1] {AutoCAD};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e2] {Plans + 3D partiel};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e3] {Rectangle jaune};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e4] {Suivi : Mme Wissal};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e5] {Client satisfait};
+\end{tikzpicture}
+\end{center}
+
+% =============================================================================
+\newpage
+\section{Déroulement du projet et processus de conception}
+% =============================================================================
+\subsection{Première proposition d'aménagement}
+À partir du plan de base transmis par le client, j'ai élaboré une première
+proposition d'aménagement intérieur pour l'agence du Kram. Cette proposition
+s'est appuyée sur les principes de conception développés lors du premier projet —
+\textbf{lisibilité de l'espace, accueil chaleureux, optimisation des flux} —
+en les adaptant aux spécificités du nouveau local.
+La proposition a été livrée au client pour validation. À la réception du
+dossier, le client a cependant signalé qu'un espace représenté sur le plan
+\textbf{ne correspondait pas au périmètre réel de l'agence} : un local
+identifiable sur le plan par un petit rectangle devait être intégralement
+exclu de l'aménagement, celui-ci n'appartenant pas à la superficie attribuée
+à l'agence.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1\textwidth]{1ER.pdf}
+\caption{Plan d'aménagement — Première proposition soumise au client}
+\label{fig:microkram_p1}
+\end{figure}
+\newpage
+\subsection{Retour client et identification de la contrainte}
+Le retour du client a mis en évidence une \textbf{discordance entre les données
+transmises initialement et la réalité du terrain} : l'espace en question,
+matérialisé par un repère sur le plan, correspondait à un local indépendant
+ne faisant pas partie du bail de l'agence. Cette information, non communiquée
+lors du brief initial, a nécessité une révision complète de la proposition
+d'aménagement.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{AAAA.jpeg}
+\caption{Annotation client — Identification de l'espace non aménageable}
+\label{fig:microkram_annotation}
+\end{figure}
+\subsection{Deuxième proposition — Version révisée et validée}
+
+Sous le suivi de Madame Wissal Hidri, j'ai procédé à une \textbf{révision
+complète de la proposition}. Les ajustements ont porté sur l'exclusion définitive
+de l'espace non aménageable et la redistribution fonctionnelle des zones
+restantes, afin de produire un plan d'aménagement cohérent, conforme au
+périmètre réel de l'agence et répondant aux attentes du client.
+
+Cette révision a également été l'occasion de \textbf{retravailler la fluidité
+des circulations} et d'optimiser l'organisation fonctionnelle de l'espace,
+en tenant compte des nouvelles contraintes dimensionnelles.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4
+\textwidth]{final micro-Model.pdf}
+\caption{Plan d'aménagement — Deuxième proposition révisée et validée}
+\label{fig:microkram_final}
+\end{figure}
+\newpage
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=4\textheight, keepaspectratio]{K1.pdf}
+\caption{Plan maçonnerie avec vitrages}
+\label{fig:K1}
+\end{figure}
+
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{K2.pdf}
+\caption{Plan d'aménagement}
+\label{fig:K2}
+\end{figure}
+
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{K3.pdf}
+\caption{Plan calpinage}
+\label{fig:K3}
+\end{figure}
+
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{K4.pdf}
+\caption{Plan faux-plafond}
+\label{fig:K4}
+\end{figure}
+
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{K5.pdf}
+\caption{Plan éclairage}
+\label{fig:K5}
+\end{figure}
+
+
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{K3.pdf}
+\caption{Plan calpinage}
+\label{fig:K3}
+\end{figure}
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{T1 (1).jpeg}
+\caption{Tableau d'implantation électrique}
+\label{fig:T1}
+\end{figure}
+
+\newpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.92\textheight, keepaspectratio]{T2.jpeg}
+\caption{Plan et coupes salle de bains}
+\label{fig:T2}
+\end{figure}
+\newpage
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=1\textheight, keepaspectratio]{AOOO.png}
+\caption{VUE 3D-Agenge microced l kram}
+\label{fig:T2}
+\end{figure}
+Dans cette vue, l’intention est de mettre en évidence que \textbf{la composition spatiale} crée \textbf{une différence}\textbf{ perceptible}, même lorsque \textbf{la charte graphique} et \textbf{le mobilier demeurent identiques}. En conservant les mêmes éléments visuels et matériels, l’attention se porte exclusivement sur l’organisation et la hiérarchisation des volumes. Cette démarche démontre que \textbf{la disposition des espaces}, la gestion des proportions et la mise en scène architecturale influencent directement la lecture du projet. Ainsi, la variation de composition devient un outil académique pour illustrer l’impact de l’agencement sur la perception, indépendamment des constantes esthétiques ou matérielles.
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.4\textheight, keepaspectratio]{ACC 1.png}
+  \caption*{Vue 3D — Bureau ched d'agence}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{AOOO.png}
+  \caption*{Vue 3D — Bureau chef d'agence adjoint}
+\end{minipage}
+\end{figure}
+% =============================================================================
+\newpage
+\section{Analyse critique}
+% =============================================================================
+
+\subsection{Apports personnels}
+
+Ce projet m'a permis de consolider les acquis méthodologiques développés lors
+de la première agence de micro-crédit, tout en me confrontant à une situation
+inédite : la gestion d'une \textbf{correction majeure consécutive à des données
+initiales incomplètes}. Cette expérience m'a appris l'importance de la
+\textbf{vérification systématique du programme spatial} avant d'engager
+la phase de conception, et la nécessité de valider les données de base
+directement auprès du client ou sur site, lorsque cela est possible.
+
+Par ailleurs, la conduite de cette mission en parallèle d'autres projets
+m'a conduite à développer une meilleure \textbf{gestion des priorités et
+du temps}, en apprenant à produire un travail rigoureux malgré des délais
+contraints.
+
+\subsection{Contraintes rencontrées et solutions adoptées}
+\begin{tcolorbox}[nuancebox, title={Contraintes \& solutions — Projet agence Le Kram}]
+
+\renewcommand{\arraystretch}{1.2}
+\small
+
+\begin{tabular}{>{\bfseries}p{6cm} p{6.8cm}}
+
+Contrainte & Solution adoptée \\
+\hline
+
+Données initiales incomplètes (espace exclu non signalé)
+& Révision complète de la proposition · intégration de la contrainte en redistribution fonctionnelle \\
+\hline
+
+Contraintes de temps (missions simultanées)
+& Priorisation des livrables essentiels · 3D partielle plutôt que rendu complet \\
+\hline
+
+Cohérence avec le premier projet (même client, même typologies)
+& Application des principes établis · adaptation aux spécificités du nouveau local \\
+
+\end{tabular}
+
+\end{tcolorbox}
+
+\subsection{Évaluation des résultats}
+
+La deuxième proposition a été \textbf{validée par le client}, confirmant
+que les ajustements apportés répondaient fidèlement aux exigences du programme
+réel de l'agence. Ce projet, bien que plus succinct que le premier dans ses
+livrables, illustre une réalité professionnelle fondamentale : la qualité
+d'un dossier technique ne se mesure pas uniquement au nombre de documents
+produits, mais à leur \textbf{précision, leur conformité et leur adéquation
+aux contraintes réelles} du projet.
+
+% =============================================================================
+\newpage
+\section{Synthèse du projet}
+% =============================================================================
+
+\begin{center}
+\begin{tikzpicture}[
+  comp/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=4cm, minimum height=1.1cm,
+    text width=3.8cm, align=center,
+    fill=nuancePrimary!20, draw=nuancePrimary, line width=1pt,
+    font=\small\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary}
+]
+
+% Centre
+\node[
+  rectangle, rounded corners=4pt,
+  fill=nuanceDark, draw=nuancePrimary, line width=1.5pt,
+  font=\bfseries\small\color{nuancePrimary},
+  minimum width=4.2cm, minimum height=1.3cm,
+  align=center
+] (c) at (0,0) {Compétences\\développées};
+
+% Blocs
+\node[comp] (a) at (-5.5, 2.2)
+  {\textbf{Rigueur technique}\\Vérification des données\\avant conception};
+
+\node[comp] (b) at (5.5, 2.2)
+  {\textbf{Gestion de projet}\\Révision · Ajustement\\sous contraintes de temps};
+
+\node[comp] (d) at (-5.5,-2.2)
+  {\textbf{Adaptabilité}\\Réponse rapide\\à un retour client};
+
+\node[comp] (e) at (5.5,-2.2)
+  {\textbf{Continuité de mission}\\Capitaliser sur\\l'expérience précédente};
+
+% Flèches centre → blocs
+\draw[fl] (c) -- (a);
+\draw[fl] (c) -- (b);
+\draw[fl] (c) -- (d);
+\draw[fl] (c) -- (e);
+
+\end{tikzpicture}
+\end{center}
+
+Ce projet, mené dans un contexte de contraintes temporelles réelles, témoigne
+de la capacité à \textbf{maintenir une exigence professionnelle dans un cadre
+limité}. Il illustre également l'importance des allers-retours entre le
+concepteur et le client comme levier d'amélioration continue, et confirme que
+la précision des informations initiales est une condition déterminante pour la
+réussite d'une mission de conception.

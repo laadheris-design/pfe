@@ -1,0 +1,761 @@
+% ============================================================
+%  PREMIÈRE PARTIE — VERSION MISE EN PAGE PROFESSIONNELLE
+%  Rapport de stage ESSTED — Nuance d'Intérieur 2025-2026
+%  Sirine Laadheri
+%  ──────────────────────────────────────────────────────────
+%  TOUS LES PACKAGES ET STYLES SONT DANS CE FICHIER.
+%  Copiez le bloc PRÉAMBULE dans votre main.tex,
+%  et le bloc CHAPITRE dans votre chap2.tex.
+% ============================================================
+
+
+% ██████████████████████████████████████████████████████████
+%  PRÉAMBULE — À INTÉGRER DANS main.tex
+% ██████████████████████████████████████████████████████████
+
+% ── Mise en page ─────────────────────────────────────────────────────────
+
+\onehalfspacing
+\setlength{\parskip}{7pt}
+\setlength{\parindent}{0pt}
+
+% ── Typographie ───────────────────────────────────────────────────────────
+
+\definecolor{nuancePrimary}{RGB}{240,200,70}
+\definecolor{nuanceSecondary}{RGB}{245,215,120}
+\definecolor{nuanceTertiary}{RGB}{250,230,170}
+\definecolor{nuanceDark}{RGB}{40,40,40}
+\definecolor{nuanceLight}{RGB}{250,247,235}
+\definecolor{nuanceGray}{RGB}{120,120,120}
+\definecolor{nuanceAccent}{RGB}{180,145,30}   % doré foncé pour accents fins
+
+% ── Graphiques & figures ─────────────────────────────────────────────────
+
+\usetikzlibrary{positioning,shapes.geometric,arrows.meta,fit,backgrounds}
+
+% ── Tableaux ─────────────────────────────────────────────────────────────
+
+\renewcommand{\arraystretch}{1.5}
+
+% ── Boîtes & encadrés ────────────────────────────────────────────────────
+
+\setlist[itemize]{
+  leftmargin=1.4em,
+  itemsep=3pt,
+  topsep=4pt,
+  label={\color{nuancePrimary}\rule{5pt}{5pt}}   % carré doré
+}
+
+% ── En-têtes & pieds de page ─────────────────────────────────────────────
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}   % pas de ligne d'en-tête standard
+
+% Pied de page gauche : titre courant
+
+% Pied de page centre : numéro
+\fancyfoot[C]{%
+   \color{nuanceDark}\small\thepage
+}
+% Pied de page droit : année
+
+
+% ── Titres — style ESSTED + élégance ─────────────────────────────────────
+
+
+% Chapter : grand titre avec filet doré
+\titleformat{\chapter}[display]
+  {\normalfont\fontsize{20}{26}\bfseries\color{nuanceDark}}
+  {%
+    \vspace{-1cm}%
+    \color{nuancePrimary}\rule{\linewidth}{2pt}\\[4pt]
+    \fontsize{10}{12}\normalfont\color{nuanceGray}\scshape
+    \chaptertitlename\ \thechapter
+  }
+  {6pt}
+  {}
+  [\vspace{4pt}\color{nuancePrimary}\rule{\linewidth}{1pt}]
+
+% Section : numéro doré + titre foncé
+\titleformat{\section}
+  {\normalfont\fontsize{14}{18}\bfseries\color{nuanceDark}}
+  {\color{nuancePrimary}\thesection\enspace}
+  {0pt}
+  {}
+  [\vspace{2pt}\color{nuancePrimary!50}\rule{0.4\linewidth}{0.5pt}]
+
+% Subsection : petite lettrine colorée
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{16}\itshape\bfseries\color{nuanceGray}}
+  {\color{nuancePrimary}\thesubsection\enspace}
+  {0pt}
+  {}
+
+\titlespacing*{\chapter}{0pt}{-10pt}{20pt}
+\titlespacing*{\section}{0pt}{16pt}{8pt}
+\titlespacing*{\subsection}{0pt}{12pt}{5pt}
+
+% ── Légendes ─────────────────────────────────────────────────────────────
+\captionsetup{
+  font={small,it},
+  labelfont={bf,color=nuancePrimary},
+  labelsep=quad,
+  justification=centering,
+  skip=6pt
+}
+\titleformat{\section}
+  {\normalfont\fontsize{14}{18}\bfseries\color{nuanceDark}}
+  {\color{nuancePrimary}\arabic{section}\enspace}
+  {0pt}
+  {}
+  [\vspace{2pt}\color{nuancePrimary!50}\rule{0.4\linewidth}{0.5pt}]
+% ── Styles TikZ ──────────────────────────────────────────────────────────
+\tikzset{
+  box/.style={
+    rectangle, rounded corners=5pt,
+    draw=nuanceDark, line width=1pt,
+    align=center, text centered, inner sep=6pt
+  },
+  arrow/.style={-{Stealth[scale=1.2]}, thick, color=nuanceDark}
+}
+
+% ── Styles tcolorbox ─────────────────────────────────────────────────────
+\tcbset{
+  % Encadré principal (jaune/crème)
+  nuancebox/.style={
+    enhanced, breakable,
+    colback=nuanceLight,
+    colframe=nuancePrimary,
+    colbacktitle=nuancePrimary,
+    coltitle=nuanceDark,
+    fonttitle=\bfseries\small,
+    arc=4pt, boxrule=1pt,
+    left=8pt, right=8pt, top=6pt, bottom=6pt,
+    drop shadow={
+      shadow xshift=2pt, shadow yshift=-2pt,
+      opacity=0.15, fill=nuanceDark
+    }
+  },
+  % Ligne d'info légère
+  infoline/.style={
+    enhanced,
+    colback=nuancePrimary!12,
+    colframe=nuancePrimary,
+    arc=3pt, boxrule=0.8pt,
+    left=8pt, right=8pt, top=5pt, bottom=5pt
+  },
+  % Citation / mot-clé
+  citation/.style={
+    enhanced,
+    colback=white,
+    colframe=nuancePrimary,
+    leftrule=4pt, toprule=0pt, bottomrule=0pt, rightrule=0pt,
+    arc=0pt,
+    left=10pt, right=6pt, top=5pt, bottom=5pt,
+    fontupper=\itshape\small\color{nuanceDark}
+  },
+  % Analyse (fond sombre)
+  analyse/.style={
+    enhanced,
+    colback=nuanceDark,
+    colframe=nuancePrimary,
+    colbacktitle=nuancePrimary,
+    coltitle=nuanceDark,
+    fonttitle=\bfseries\small,
+    fontupper=\small\color{white},
+    arc=4pt, boxrule=1pt,
+    left=8pt, right=8pt, top=6pt, bottom=6pt,
+    drop shadow={shadow xshift=2pt,shadow yshift=-2pt,opacity=0.2,fill=black}
+  }
+}
+
+% ── Commande : mot-clé en doré ────────────────────────────────────────────
+\newcommand{\motcle}[1]{%
+  \textbf{\color{nuanceAccent}#1}%
+}
+
+% ── Commande : séparateur de section élégant ──────────────────────────────
+\newcommand{\separateur}{%
+  \vspace{0.5cm}
+  \begin{center}
+    \color{nuancePrimary}%
+    \rule{1.5cm}{0.5pt}\hspace{6pt}%
+    \rule{4pt}{4pt}\hspace{6pt}%
+    \rule{1.5cm}{0.5pt}
+  \end{center}
+  \vspace{0.3cm}
+}
+
+% ── Commande : encadré de début de chapitre ───────────────────────────────
+\newcommand{\bandeauPartie}[3]{%
+  % #1 = numéro/titre court   #2 = infos ligne   #3 = couleur fond
+  \vspace{0.5cm}
+  \begin{tcolorbox}[
+    enhanced,
+    colback=#3,
+    colframe=nuancePrimary,
+    arc=5pt, boxrule=1.5pt,
+    left=12pt, right=12pt, top=10pt, bottom=10pt,
+    drop shadow={shadow xshift=3pt,shadow yshift=-3pt,opacity=0.2,fill=black}
+  ]
+  \begin{center}
+    {\color{nuancePrimary}\fontsize{12}{15}\bfseries #1}\\[5pt]
+    {\color{white}\fontsize{9}{12}\normalfont #2}
+  \end{center}
+  \end{tcolorbox}
+  \vspace{0.6cm}
+}
+
+
+% ██████████████████████████████████████████████████████████
+%  CHAPITRE — chap2.tex (corps du chapitre amélioré)
+% ██████████████████████████████████████████████████████████
+
+\chapter*{}
+
+\let\oldsection\section
+\renewcommand{\section}[1]{\oldsection{\textcolor{gray}{#1}}}
+
+% ── Bandeau ───────────────────────────────────────────────────────────────
+\bandeauPartie%
+  {1\textsuperscript{ÈRE} PARTIE — PRÉSENTATION DE L'ORGANISME}%
+  {Agence~: \textbf{Nuance d'Intérieur}
+   \quad\textbullet\quad
+   Fondatrice~: \textbf{Mme Anissa Hached}
+   \quad\textbullet\quad
+   Fondée en~: \textbf{2009}}%
+  {nuanceDark}
+
+% ── Citation d'ouverture ──────────────────────────────────────────────────
+\begin{tcolorbox}[citation]
+« Concevoir un espace, c'est écouter les personnes qui vont le vivre,
+puis traduire leurs aspirations en formes, en lumière et en matière. »
+\end{tcolorbox}
+
+\vspace{0.4cm}
+
+% =============================================================================
+\newpage
+\section{Présentation de l’Organisme}
+\addcontentsline{toc}{section}{Présentation de l’Organisme}
+% =============================================================================
+
+L'intégration en milieu professionnel constitue une étape essentielle dans
+la formation en architecture d'intérieur, permettant de confronter les
+connaissances théoriques à la réalité du terrain. Dans ce cadre, j'ai
+effectué mon stage au sein de l'agence \motcle{Nuance d'Intérieur},
+spécialisée dans la conception et l'aménagement d'espaces intérieurs
+haut de gamme à Tunis.
+
+Cette expérience m'a offert l'opportunité de découvrir le fonctionnement
+réel d'une agence ainsi que les différentes phases d'un projet, de la
+conception à la réalisation. Elle m'a également permis de développer mes
+compétences techniques et créatives, tout en m'adaptant aux exigences
+du milieu professionnel. À travers cette première partie, je présenterai
+l'organisme d'accueil en abordant son historique, son organisation,
+son approche méthodologique, son marché ainsi que mon intégration
+au sein de l'équipe.
+
+% =============================================================================
+\section{Historique et contexte}
+% =============================================================================
+
+
+
+\motcle{Nuance d'Intérieur} a été fondée en \textbf{2009} par Madame Anissa
+Hached, architecte d'intérieur et décoratrice passionnée par la création
+d'espaces à la fois esthétiques et fonctionnels. Dès sa création, l'agence
+s'est spécialisée dans la conception et l'aménagement d'espaces intérieurs,
+en adoptant une approche fondée sur le \motcle{sur-mesure} et la qualité
+des réalisations.
+\begin{tcolorbox}[nuancebox, title={Valeurs fondatrices de l'agence}]
+\begin{center}
+\begin{tikzpicture}[
+  val/.style={
+    rounded rectangle, draw=nuancePrimary, fill=nuancePrimary!15,
+    line width=0.8pt, font=\small\bfseries\color{nuanceDark},
+    inner sep=6pt, minimum height=1cm
+  }
+]
+  \node[val] at (0,0)     {Sur-mesure};
+  \node[val] at (3.2,0)   {Qualité};
+  \node[val] at (6.4,0)   {Créativité};
+  \node[val] at (9.6,0)   {Écoute client};
+  \node[val] at (12.8,0)  {Innovation};
+\end{tikzpicture}
+\end{center}
+\end{tcolorbox}
+Au fil des années, Nuance d'Intérieur a su évoluer et élargir son champ
+d'intervention en réalisant des projets résidentiels, commerciaux et
+professionnels. Grâce à l'expérience acquise et aux collaborations avec
+différents partenaires, l'agence a renforcé sa position sur le marché
+tunisien et continue aujourd'hui à proposer des projets innovants,
+adaptés aux besoins de sa clientèle.
+
+% ── Frise chronologique ───────────────────────────────────────────────────
+\begin{center}
+\resizebox{0.72\textwidth}{!}{%
+\begin{tikzpicture}[
+  evt/.style={
+    rectangle,
+    rounded corners=2pt,
+    minimum width=1.7cm,
+    minimum height=0.6cm,
+    text width=1.6cm,
+    align=center,
+    fill=nuanceLight,
+    draw=nuancePrimary,
+    line width=0.6pt,
+    font=\tiny\bfseries\color{nuanceDark}
+  },
+  ligne/.style={thin, color=nuancePrimary}
+]
+
+\draw[ligne] (0,0)--(8,0);
+
+\foreach \x in {0,2.7,5.3,8}
+  \filldraw[nuancePrimary] (\x,0) circle (2.3pt);
+
+\node[evt] at (0,1)
+{{\color{nuancePrimary}2009}\\Fondation};
+
+\node[evt] at (2.7,-1)
+{Expansion};
+
+\node[evt] at (5.3,1)
+{Partenariats};
+
+\node[evt] at (8,-1)
+{{\color{nuancePrimary}2025}\\Stage};
+
+\draw[ligne,dashed] (0,0)--(0,0.6);
+\draw[ligne,dashed] (2.7,0)--(2.7,-0.6);
+\draw[ligne,dashed] (5.3,0)--(5.3,0.6);
+\draw[ligne,dashed] (8,0)--(8,-0.6);
+
+\end{tikzpicture}
+}
+\end{center}
+
+
+
+% =============================================================================
+\section{Structure organisationnelle}
+% =============================================================================
+
+\subsection*{Organisation de l'agence}
+
+L'organisation de l'agence repose sur une hiérarchie claire, dirigée par
+la fondatrice, Madame Anissa Hached, qui \motcle{supervise l'ensemble des
+projets} et assure la coordination avec les ingénieurs, architectes et
+partenaires techniques. Sous sa supervision, chaque membre de l'équipe
+réalise ses missions avec rigueur, en bénéficiant de conseils et de
+corrections pour garantir la qualité des projets.
+
+Tous les membres sont polyvalents et participent activement aux tâches
+suivantes :
+
+\begin{itemize}
+  \item Conception et réalisation des plans 2D ;
+  \item Modélisation et rendu 3D des espaces ;
+  \item Visites de chantier pour relevés et suivi ;
+  \item Suivi complet des projets et coordination avec les fournisseurs
+        \textbf{(sous la responsabilité directe de la fondatrice)}.
+\end{itemize}
+
+% ── Organigramme ──────────────────────────────────────────────────────────
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[node distance=3.5cm]
+  \node[box, fill=nuancePrimary, text width=6cm] (fondatrice) {
+    \includegraphics[width=4cm,height=4cm]{A.jpeg}\\[0.3cm]
+    \textbf{\Large Anissa HACHED}\\[0.2cm]
+    \normalsize Fondatrice · Supervision générale\\Contrôle qualité · Coordination
+  };
+  \node[box, fill=nuanceSecondary, text width=5.5cm,
+        below left=of fondatrice, xshift=-1.5cm] (collab1) {
+    \includegraphics[width=3.5cm,height=3.5cm]{W.jpeg}\\[0.3cm]
+    \textbf{\large Wissal HIDRI}\\[0.2cm]
+    Plans 2D · Modélisation 3D · Suivi chantier
+  };
+  \node[box, fill=nuanceSecondary, text width=5.5cm,
+        below right=of fondatrice, xshift=1.5cm] (collab2) {
+    \includegraphics[width=3.5cm,height=3.5cm]{A.png}\\[0.3cm]
+    \textbf{\large Amani HOUAS}\\[0.2cm]
+    Plans 2D · Modélisation 3D · Suivi chantier
+  };
+  \node[box, fill=nuanceTertiary, text width=5cm,
+        below left=of collab1] (stag1) {
+    \includegraphics[width=3cm,height=3cm]{S.jpeg}\\[0.2cm]
+    \textbf{Sirine LAADHERI}\\[0.1cm]
+    \small ESSTED — Licence 3
+  };
+  \node[box, fill=nuanceTertiary, text width=5cm,
+        below=of collab1] (stag2) {
+    \includegraphics[width=3cm,height=3cm]{D (2).jpeg}\\[0.2cm]
+    \textbf{Med.Ali JBENIANI}\\[0.1cm]
+    \small {[École · Niveau]}
+  };
+  \node[box, fill=nuanceTertiary, text width=5cm,
+        below=of collab2] (stag3) {
+    \includegraphics[width=3cm,height=3cm]{I (2).jpeg}\\[0.2cm]
+    \textbf{Isslem JLASSI}\\[0.1cm]
+    \small {[École · Niveau]}
+  };
+  \node[box, fill=nuanceTertiary, text width=5cm,
+        below right=of collab2] (stag4) {
+    \includegraphics[width=3cm,height=3cm]{N.jpeg}\\[0.2cm]
+    \textbf{Nourchene BOUHOULI}\\[0.1cm]
+    \small {[École · Niveau]}
+  };
+  \draw[arrow] (fondatrice)--(collab1);
+  \draw[arrow] (fondatrice)--(collab2);
+  \draw[arrow] (collab1)--(stag1);
+  \draw[arrow] (collab1)--(stag2);
+  \draw[arrow] (collab2)--(stag3);
+  \draw[arrow] (collab2)--(stag4);
+\end{tikzpicture}
+}
+\caption{Organigramme de l'équipe — Nuance d'Intérieur}
+\label{fig:organigramme}
+\end{figure}
+
+
+% =============================================================================
+\newpage
+\section{Organisation spatiale et équipements}
+% =============================================================================
+
+\begin{figure}[H]
+\centering
+
+\begin{minipage}[c]{0.42\textwidth}
+
+L'agence est implantée au \motcle{12 Rue Omar El Khayam, Bureau D0-3,
+Cité Essaada 2070, La Marsa}, dans une zone dynamique et très fréquentée
+de la banlieue nord de Tunis, favorisant l'accessibilité et la visibilité
+de la structure.
+
+\vspace{0.3cm}
+
+\begin{tcolorbox}[infoline]
+\small
+\textbf{Emplacement stratégique :}
+quartier accessible, environnement actif et proximité des clients.
+\end{tcolorbox}
+
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.54\textwidth}
+
+\centering
+\begin{tikzpicture}
+\node[
+  draw=nuancePrimary,
+  line width=1.5pt,
+  inner sep=2mm,
+  drop shadow={
+    shadow xshift=2pt,
+    shadow yshift=-2pt,
+    opacity=0.15,
+    fill=nuanceDark
+  }
+]
+{
+\includegraphics[width=\textwidth]
+{Capture d'écran 2026-03-05 165953.png}
+};
+\end{tikzpicture}
+
+\caption{Vue satellite — Localisation de l'agence}
+\label{fig:carte}
+
+\end{minipage}
+
+\end{figure}
+L'agence est organisée sur un seul niveau et se compose de
+\textbf{trois sous-espaces principaux} :
+
+\vspace{0.4cm}
+\begin{center}
+\begin{tikzpicture}[
+  zone/.style={
+    rectangle, rounded corners=5pt,
+    minimum width=4.2cm, minimum height=2.2cm,
+    text width=4cm, align=center,
+    draw=nuancePrimary, line width=1.5pt,
+    font=\small\color{nuanceDark}
+  }
+]
+  \node[zone, fill=nuancePrimary!70] (z1) at (0,0) {
+    \textbf{\large Zone 1}\\[5pt]
+    Espace d'accueil\\
+    {\footnotesize Bureau employés + stagiaires}
+  };
+  \node[zone, fill=nuancePrimary!35] (z2) at (5.8,0) {
+    \textbf{\large Zone 2}\\[5pt]
+    Bureau principal\\
+    {\footnotesize Mme Anissa Hached}
+  };
+  \node[zone, fill=nuancePrimary!12] (z3) at (11.6,0) {
+    \textbf{\large Zone 3}\\[5pt]
+    Salle d'eau\\
+    {\footnotesize Sanitaires}
+  };
+  \draw[dashed, color=nuancePrimary, thick] (2.7,-1.6)--(2.7,1.6);
+  \draw[dashed, color=nuancePrimary, thick] (8.9,-1.6)--(8.9,1.6);
+\end{tikzpicture}
+\end{center}
+\vspace{0.3cm}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2pt, inner sep=3mm,
+        drop shadow={shadow xshift=2pt,shadow yshift=-2pt,
+        opacity=0.15,fill=nuanceDark}]
+    {\includegraphics[width=0.67\textwidth]{PLAN.png}};
+\end{tikzpicture}
+\caption{Plan de l'agence Nuance d'Intérieur — La Marsa}
+\label{fig:plan_agence}
+\end{figure}
+
+% =============================================================================
+\newpage
+\section{Approche méthodologique}
+% =============================================================================
+
+\subsection*{Approche conceptuelle}
+
+La philosophie de l'agence repose sur la création d'espaces
+\motcle{élégants, fonctionnels et cohérents}, où chaque détail est étudié
+avec soin et le client placé au centre du processus de conception.
+Nuance d'Intérieur développe chaque projet à partir d'une phase
+d'idéation approfondie — analyse des besoins, contexte spatial,
+contraintes techniques — afin de proposer des solutions sur-mesure
+alliant esthétisme et fonctionnalité.
+
+\vspace{0.4cm}
+
+% ── Schéma processus ──────────────────────────────────────────────────────
+\begin{center}
+\begin{tikzpicture}[
+  etape/.style={
+    rectangle, rounded corners=4pt,
+    minimum width=2.6cm, minimum height=1.2cm,
+    text width=2.4cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark},
+    drop shadow={shadow xshift=1.5pt,shadow yshift=-1.5pt,
+    opacity=0.12,fill=nuanceDark}
+  },
+  fl/.style={->{Stealth[scale=1.1]}, thick, color=nuancePrimary, line width=1.5pt}
+]
+  \node[etape] (e1) at (0,0)     {Analyse\\des besoins};
+  \node[etape] (e2) at (3.3,0)   {Idéation\\concept};
+  \node[etape] (e3) at (6.6,0)   {Plans 2D\\AutoCAD};
+  \node[etape] (e4) at (9.9,0)   {Modélisation\\3D};
+  \node[etape] (e5) at (13.2,0)  {Suivi de\\chantier};
+
+  \foreach \a/\b in {e1/e2, e2/e3, e3/e4, e4/e5}
+    \draw[fl] (\a)--(\b);
+
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e1] {Brief client};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e2] {Mood board};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e3] {Technique};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e4] {3DS Max};
+  \node[font=\tiny\color{nuanceGray}, below=5pt of e5] {Contrôle qualité};
+\end{tikzpicture}
+\end{center}
+\subsection*{Approche commerciale et relationnelle}
+
+Sur le plan commercial, Nuance d'Intérieur s'appuie sur une stratégie
+de \motcle{collaboration et de réseau professionnel}, travaillant en
+partenariat avec des ingénieurs, des architectes et des promoteurs
+immobiliers. Son approche relationnelle repose sur un suivi personnalisé
+tout au long du projet, renforcé par une présence active sur les réseaux
+sociaux pour valoriser ses réalisations.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2pt, inner sep=3mm,
+        drop shadow={shadow xshift=2pt,shadow yshift=-2pt,
+        opacity=0.12,fill=nuanceDark}]
+    {\includegraphics[width=0.88\textwidth]{RS.png}};
+\end{tikzpicture}
+\caption{Présence digitale — Réseaux sociaux de l'agence}
+\label{fig:reseaux_sociaux}
+\end{figure}
+
+% =============================================================================
+\newpage
+\section{Marché de l'entreprise et projets pertinents}
+% =============================================================================
+
+\subsection*{Secteur d'activité et positionnement}
+
+\begin{tcolorbox}[
+  nuancebox,
+  title={Positionnement stratégique — Nuance d'Intérieur}
+]
+
+\renewcommand{\arraystretch}{1.3}
+
+\begin{tabularx}{\textwidth}{>
+{\bfseries\color{nuanceDark}}l X}
+
+Secteur d'activité
+& Architecture d'intérieur — Marché international \\
+
+\hline
+
+Positionnement
+& Haut de gamme · Sur-mesure · Personnalisation totale \\
+
+\hline
+
+Typologies traitées
+& Résidentiel · Commercial · Professionnel · Tertiaire \\
+
+\hline
+
+Clientèle cible
+& Promoteurs immobiliers · Entreprises · Particuliers \\
+
+\hline
+
+Facteurs distinctifs
+& Créativité · Suivi personnalisé · Qualité matériaux \\
+
+\end{tabularx}
+
+\end{tcolorbox}
+
+\subsection*{Relations avec les fournisseurs}
+
+Madame Anissa Hached entretient des \motcle{relations directes} avec des
+marques et fournisseurs réputés, permettant à l'agence d'accéder à des
+matériaux et produits de haute qualité dont elle garantit personnellement
+la conformité et la fiabilité.
+
+\begin{figure}[H]
+\centering
+
+\begin{tikzpicture}
+\node[
+  draw=nuancePrimary,
+  line width=1.5pt,
+  inner sep=2mm,
+  drop shadow={
+    shadow xshift=2pt,
+    shadow yshift=-2pt,
+    opacity=0.12,
+    fill=nuanceDark
+  }
+]
+{
+\includegraphics[
+  width=0.35\paperwidth,
+  keepaspectratio
+]{LOGOS.png}
+};
+\end{tikzpicture}
+
+\caption{Fournisseurs et marques partenaires — Nuance d'Intérieur}
+\label{fig:logos_fournisseurs}
+
+\end{figure}
+
+% =============================================================================
+\newpage
+\section{Mon engagement dans le cadre de l'agence}
+% =============================================================================
+
+\subsection*{Intégration et rôle au sein de l'équipe}
+
+J'ai intégré l'agence Nuance d'Intérieur du
+\motcle{26 janvier 2026 au 02 mai 2026}, au sein de l'espace d'accueil
+partagé avec les collaboratrices Wissal et Amani ainsi que les autres
+stagiaires. Dès mon arrivée, Madame Anissa Hached m'a accordé sa
+confiance en me confiant des missions concrètes sur des projets réels.
+
+\subsection*{Objectifs et attentes du stage}
+
+\begin{tcolorbox}[
+  nuancebox,
+  title={Objectifs pédagogiques et professionnels},
+  left=6pt,
+  right=6pt,
+  top=2pt,
+  bottom=2pt
+]
+
+\renewcommand{\arraystretch}{1}
+
+\begin{itemize}
+  \setlength{\itemsep}{1pt}
+  \setlength{\parskip}{0pt}
+  \setlength{\parsep}{0pt}
+
+  \item Comprendre le fonctionnement réel d'une agence d'architecture d'intérieur haut de gamme.
+  \item Participer activement à l'ensemble du processus de conception et de réalisation.
+  \item Maîtriser les logiciels professionnels : AutoCAD, 3DS Max, Photoshop.
+  \item Développer mes compétences en communication client et en gestion de projet.
+  \item Acquérir une vision globale du suivi de chantier.
+\end{itemize}
+
+\end{tcolorbox}
+
+
+\subsection*{Missions confiées et outils utilisés}
+
+Durant mon stage, j'ai participé à la modélisation des plans d'aménagement
+et des détails techniques, à la réalisation de coupes d'aménagement et de
+faux plafond, à la création de rendus 3D, aux visites de chantier ainsi
+qu'au suivi des projets sous la supervision directe de la fondatrice.
+
+\begin{figure}[H]
+\centering
+
+\includegraphics[width=0.10\textwidth]{3ds.png}\hfill
+\includegraphics[width=0.10\textwidth]{aut.png}\hfill
+\includegraphics[width=0.10\textwidth]{ps.png}\hfill
+\includegraphics[width=0.10\textwidth]{C22.jpeg}\hfill
+\includegraphics[width=0.10\textwidth]{LATEX.jpeg}
+
+\caption{Logiciels professionnels utilisés durant le stage}
+\label{fig:logiciels}
+
+\end{figure}
+\subsection*{Ma journée type}
+
+\begin{center}
+\begin{tikzpicture}[
+  heure/.style={
+    rectangle, rounded corners=4pt,
+    minimum width=3cm, minimum height=1.1cm,
+    text width=2.8cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\scriptsize\bfseries\color{nuanceDark},
+    drop shadow={shadow xshift=1.5pt,shadow yshift=-1.5pt,
+    opacity=0.12,fill=nuanceDark}
+  },
+  fl/.style={->{Stealth}, thick, color=nuancePrimary}
+]
+  \node[heure] (h1) at (0,0)    {8h30\\Arrivée · Brief};
+  \node[heure] (h2) at (3.6,0)  {9h–12h\\AutoCAD\\ou 3DS Max};
+  \node[heure] (h3) at (7.2,0)  {12h–13h\\Pause\\déjeuner};
+  \node[heure] (h4) at (10.8,0) {13h–16h30\\Missions\\Corrections};
+  \node[heure] (h5) at (14.4,0) {17h\\Envoi livrables\\Départ};
+
+  \foreach \a/\b in {h1/h2, h2/h3, h3/h4, h4/h5}
+    \draw[fl] (\a)--(\b);
+\end{tikzpicture}
+\end{center}
+
+\vspace{1.2cm}
+
+

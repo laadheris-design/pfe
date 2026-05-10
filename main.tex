@@ -1,0 +1,223 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[a4paper, top=2.5cm, bottom=2.5cm, right=2.5cm, left=3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{minitoc}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{mdframed}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\tcbuselibrary{skins,breakable}
+\usepackage{titlesec}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable,shadows}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+% ── Listes ───────────────────────────────────────────────────────────────
+\usepackage{enumitem}
+\definecolor{nuancePrimary}{RGB}{240,200,70}
+\definecolor{nuanceTertiary}{RGB}{210,200,100}
+\definecolor{nuanceDark}{RGB}{40,40,40}
+\definecolor{nuanceLight}{RGB}{250,247,235}
+\definecolor{nuanceGray}{RGB}{120,120,120}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}          % police moderne et lisible
+% Optionnel — police plus élégante si disponible sur Overleaf :
+% \usepackage{palatino}       % serif élégant
+% \usepackage{helvet}         % sans-serif (Arial-like)
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{tikz}
+% ── Couleurs 
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{colortbl}─────────────────────────────────────────────────────────────
+\usepackage[
+  a4paper,
+  top=2.5cm, bottom=2.5cm,
+  left=3cm, right=2.5cm,
+  marginparwidth=0pt
+]{geometry}
+\usepackage{setspace}
+\usepackage{xcolor}
+\tcbset{
+  nuancebox/.style={
+    colback=nuanceLight,
+    colframe=nuancePrimary,
+    colbacktitle=nuancePrimary,
+    coltitle=nuanceDark,
+    fonttitle=\bfseries,
+    arc=3mm,
+    boxrule=1.2pt,
+    left=8pt, right=8pt, top=6pt, bottom=6pt,
+    breakable
+  }
+}
+
+\tcbset{
+  infoline/.style={
+    colback=nuancePrimary!15,
+    colframe=nuancePrimary,
+    arc=2mm, boxrule=0.8pt,
+    left=6pt, right=6pt, top=4pt, bottom=4pt
+  }
+}
+
+\titleformat{\chapter}[display]
+  {\normalfont\fontsize{18}{22}\bfseries\color{nuanceDark}}
+  {\chaptertitlename\ \thechapter}{10pt}{}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{18}\bfseries\color{nuanceDark}}
+  {\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\normalfont\fontsize{13}{17}\itshape\color{nuanceGray}}
+  {\thesubsection}{1em}{}
+
+\captionsetup{font=small, labelfont={bf,color=nuancePrimary}, justification=centering}
+
+
+
+
+
+%type de doc
+
+%import mtaa beblio lil é è 
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{caption} % mettre dans le préambule
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows}
+\setlength{\headheight}{15pt}
+\usepackage{subcaption} % pour sous-figures
+\usetikzlibrary{positioning, shapes, arrows.meta}
+%import mtaa mini sommaire
+\usepackage[french]{minitoc}
+%import mtaa l marge
+
+%import mtaa graphe
+\usepackage{tcolorbox}
+%import mtaa pages pdf
+
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+% Styles
+\tikzset{
+box/.style={rounded corners, draw, align=center, minimum width=4.2cm, minimum height=3cm},
+arrow/.style={->, thick}
+}
+
+
+\usepackage[final]{pdfpages}
+
+%import mtaa yforci figure bch tokeed fi blaseteha
+\usepackage{float}
+%police
+\usepackage{pslatex}
+%creer tab
+\usepackage{array}
+%space entre les lignes \onehalfspacing \singlespacing \doublespacing
+\usepackage{setspace}
+%lista numerote
+\usepackage{enumerate}
+%tab twil
+\usepackage{longtable}
+%fusion mtaa ligne wala column fi tab 
+\usepackage{multirow}
+%type mtaa l mata wala fleche wala etoile 
+\usepackage{enumitem}
+%langue
+\usepackage{chngcntr}
+\counterwithout{section}{chapter}
+\AddToHook{cmd/chapter/before}{\setcounter{section}{0}}
+\usepackage{etoc}
+\usepackage[french]{babel}
+%titre lkol tab wala figure
+\usepackage[font=small , labelfont=bf]{caption}
+\onehalfspacing
+%space bin paragraph
+\setlength{\parskip}{10pt}
+%ism chap fi kol page
+\renewcommand{\thesubsection}{}
+\setcounter{secnumdepth}{2}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\nouppercase{\leftmark}}
+\usepackage{longtable} 
+\usepackage{geometry}
+\usepackage{needspace}
+% Définir les marges de la page
+\geometry{a4paper, margin=1in}
+\usepackage[Glenn]{fncychap}
+
+%\usepackage[Conny]{fncychap}
+%\usepackage[Bjarne]{fncychap}
+% Permet de générer le mini-sommaire
+\setcounter{minitocdepth}{2}  % Profondeur (sections et sous-sections)
+\mtcindent=20pt           % Indentation
+
+% --- Table des matières ---
+\usepackage{tocbibind} 
+\setcounter{tocdepth}{0}
+\renewcommand{\contentsname}{Sommaire}
+
+\begin{document}
+\setcounter{chapter}{0}
+\dominitoc
+\mtcselectlanguage{french}
+
+ \includepdf[pages=1]{sys1.pdf}
+ \clearpage
+\thispagestyle{empty}
+\null
+\newpage
+ \includepdf[pages=1-2]{re.pdf}
+\include{som}
+
+\newpage
+
+% Liste des figures
+
+\clearpage
+\thispagestyle{empty}
+\markboth{}{}
+\include{intro}
+\include{chap2}
+
+\include{AMC} 
+
+\include{MicroCréd}
+\include{1}
+\include{BG}
+%\include{DIAR EL BAHR}
+\include{cuisine}
+\include{Villa Marsa}
+\include{SAF}
+\clearpage
+\thispagestyle{empty}
+\markboth{}{}
+
+\include{bilan}
+\include{conc}
+\end{document} 

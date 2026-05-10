@@ -1,0 +1,387 @@
+% ============================================================
+%  PROJET N°3 — PROMOTION IMMOBILIÈRE — LIBIE
+%  Aménagement bureaux niveaux 22 à 24
+%  Rapport de stage — ESSTED / Nuance d'Intérieur 2025-2026
+%  Réalisé par : Sirine Laadheri
+% ============================================================
+
+\chapter*{Promotion Immobilière — LIBIE}
+\fancyfoot[CE,CO]{\thepage}
+
+% ── BANDEAU D'IDENTITÉ ────────────────────────────────────────────────────
+\vspace{0.6cm}
+\begin{tcolorbox}[
+  colback=nuanceDark, colframe=nuancePrimary,
+  arc=5mm, boxrule=2pt,
+  left=18pt, right=18pt, top=16pt, bottom=16pt
+]
+\begin{center}
+  {\color{nuancePrimary}\fontsize{13}{16}\bfseries PROJET N°4 — PROMOTION IMMOBILIÈRE}\\[6pt]
+  {\color{white}\fontsize{10}{13}\normalfont
+    Projet~: \textbf{LIBIE} \quad|\quad
+    Niveaux~: \textbf{22 · 23 · 24} \quad|\quad
+    Typologie~: \textbf{Espaces de bureaux — Tour 25 étages}
+  }
+\end{center}
+\end{tcolorbox}
+\vspace{0.5cm}
+
+% =============================================================================
+\newpage
+\section{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+% =============================================================================
+
+Dans le cadre d'une promotion immobilière de \textbf{25 étages}, les plans
+architecturaux initiaux ont été réalisés par un bureau d'architecture, puis
+transmis à l'agence Nuance d'Intérieur pour le développement de
+l'aménagement intérieur.
+
+Mon intervention porte sur les \textbf{niveaux 22 à 24}, dédiés aux espaces
+de bureaux. Le travail a consisté à assurer la lisibilité des espaces, à
+structurer l'aménagement intérieur et à définir une ambiance globale à
+travers la réalisation de mood boards et de plans d'aménagement.
+
+Ce chapitre présente les principes d'organisation spatiale, les choix
+d'aménagement ainsi que les intentions d'ambiance, dans le but de garantir
+des \textbf{espaces de travail cohérents, fonctionnels et adaptés aux usages
+contemporains}.
+
+\begin{tcolorbox}[nuancebox, title={Fiche signalétique du projet}]
+
+\renewcommand{\arraystretch}{1.2}
+\small
+
+\begin{tabular}{@{} l l @{}}
+
+\textbf{\color{nuanceDark}Intitulé} 
+& Aménagement intérieur — Promotion LIBIE \\
+\hline
+
+\textbf{\color{nuanceDark}Localisation} 
+& Libye \\
+\hline
+
+\textbf{\color{nuanceDark}Programme} 
+& Tour de bureaux — 25 niveaux \\
+\hline
+
+\textbf{\color{nuanceDark}Niveaux concernés} 
+& Étages 22, 23 et 24 \\
+\hline
+
+\textbf{\color{nuanceDark}Typologie spatiale} 
+& Espaces tertiaires — Plateaux de bureaux \\
+\hline
+
+\textbf{\color{nuanceDark}Mission reçue} 
+& Plans architecturaux transmis par bureau d'architecture \\
+\hline
+
+\textbf{\color{nuanceDark}Livrables produits} 
+& Plans d'aménagement · Mood boards \\
+\hline
+
+\textbf{\color{nuanceDark}Logiciels utilisés} 
+& AutoCAD · 3DS Max (si applicable) \\
+
+\end{tabular}
+
+\end{tcolorbox}
+% =============================================================================
+\newpage
+\section{Contexte et organisation du projet}
+% =============================================================================
+
+\subsection{Chaîne d'intervenants}
+
+Ce projet s'inscrit dans une collaboration multi-acteurs entre le bureau
+d'architecture d'origine, l'agence Nuance d'Intérieur et le maître
+d'ouvrage. La mission de l'agence — et de la stagiaire — intervient en
+\textbf{phase d'aménagement intérieur}, à partir des plans de structure
+existants.
+
+% ── SCHÉMA CHAÎNE D'INTERVENANTS ─────────────────────────────────────────
+
+\begin{center}
+\begin{tikzpicture}[
+  acteur/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3.2cm, minimum height=1.3cm,
+    text width=3cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary, line width=1.5pt}
+]
+  \node[acteur] (a1) at (0,0)
+    {Bureau\\d'architecture\\d'origine};
+  \node[acteur] (a2) at (4.5,0)
+    {Maître\\d'ouvrage\\(Client)};
+  \node[acteur,
+    fill=nuancePrimary!40, draw=nuanceDark, line width=1.2pt
+  ] (a3) at (9,0)
+    {Nuance\\d'Intérieur\\(Agence)};
+  \node[acteur,
+    fill=nuancePrimary, draw=nuanceDark, line width=1.2pt
+  ] (a4) at (13.5,0)
+    {Sirine\\Laadheri\\(Stagiaire)};
+
+  \draw[fl] (a1) -- node[above,font=\tiny\color{nuanceGray}]{Plans archi} (a2);
+  \draw[fl] (a2) -- node[above,font=\tiny\color{nuanceGray}]{Mission} (a3);
+  \draw[fl] (a3) -- node[above,font=\tiny\color{nuanceGray}]{Tâche} (a4);
+
+  % Étiquettes rôles
+  \node[font=\tiny\color{nuanceGray}, below=6pt of a1] {Structure · Façades};
+  \node[font=\tiny\color{nuanceGray}, below=6pt of a2] {Validation};
+  \node[font=\tiny\color{nuanceGray}, below=6pt of a3] {Aménagement intérieur};
+  \node[font=\tiny\color{nuanceGray}, below=6pt of a4] {Niveaux 22–24};
+\end{tikzpicture}
+\end{center}
+
+\subsection{Répartition des niveaux}
+
+Mon intervention couvre trois étages de la tour, chacun consacré à un
+usage de bureau. Le tableau ci-dessous résume la répartition des niveaux
+traités :
+
+
+
+% =============================================================================
+\section{Phase d'analyse — État initial}
+% =============================================================================
+
+Les plans initiaux des niveaux 22 à 24, transmis par le bureau
+d'architecture, présentent des \textbf{plateaux de bureaux en phase de
+conception de base}. Cet état initial se caractérise par une organisation
+spatiale générale, avec une répartition fonctionnelle encore peu
+hiérarchisée : les espaces sont définis de manière globale, sans
+structuration précise des zones d'usage ni optimisation des circulations.
+
+Cette configuration a nécessité une \textbf{analyse et une relecture} afin
+d'améliorer la lisibilité des espaces, la cohérence fonctionnelle et
+l'efficacité globale de l'aménagement.
+
+% ── SCHÉMA DIAGNOSTIC ────────────────────────────────────────────────────
+
+\begin{center}
+\scalebox{0.78}{
+\begin{tikzpicture}[
+  pb/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3.5cm, minimum height=1.1cm,
+    text width=3.3cm, align=center,
+    fill=red!6, draw=red!40, line width=1pt,
+    font=\small\color{red!70!black}
+  },
+  sol/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3.5cm, minimum height=1.1cm,
+    text width=3.3cm, align=center,
+    fill=green!6, draw=green!50!black, line width=1pt,
+    font=\small\color{green!40!black}
+  },
+  titre/.style={font=\bfseries\small\color{nuanceDark}},
+  fl/.style={->, thick, color=nuancePrimary, line width=1.5pt}
+]
+  \node[titre] at (-1, 2.5) {État initial — Problèmes};
+  \node[titre] at (8.5, 2.5) {Après intervention — Solutions};
+  \draw[fl] (3.5, 0.5) -- node[above,font=\small\bfseries\color{nuancePrimary}]
+    {Aménagement} (5.5, 0.5);
+  \node[pb] at (1.2,  1.5) {Circulations\\non optimisées};
+  \node[pb] at (1.2,  0)   {Zoning\\peu hiérarchisé};
+  \node[pb] at (1.2, -1.5) {Ambiance\\non définie};
+  \node[sol] at (9.8,  1.5) {Flux fluides\\et hiérarchisés};
+  \node[sol] at (9.8,  0)   {Zones clairement\\structurées};
+  \node[sol] at (9.8, -1.5) {Mood board\\défini};
+\end{tikzpicture}
+}
+\end{center}
+\vspace{0.4cm}
+
+% ── PLANS EXISTANTS ───────────────────────────────────────────────────────
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.6\textheight,
+keepaspectratio, page=1]{EXISTAN 22 23.pdf}
+\caption{Plan existant — Étages 22–23 (état initial reçu du bureau d'architecture)}
+\label{fig:existant_2223}
+\end{figure}
+
+\vspace{-0.3cm}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.6\textheight,
+keepaspectratio, page=1]{EXISTAN 24 25.pdf}
+\caption{Plan existant — Étages 23–24 (état initial reçu du bureau d'architecture)}
+\label{fig:existant_2425}
+\end{figure}
+
+% =============================================================================
+\newpage
+\section{Phase de conception — Plans d'aménagement}
+% =============================================================================
+
+À partir des plans existants analysés, j'ai développé les
+\textbf{plans d'aménagement} des trois niveaux concernés. L'objectif
+était de structurer les plateaux en zones fonctionnelles cohérentes,
+d'optimiser les flux de circulation et de proposer une organisation
+spatiale adaptée aux usages contemporains des espaces de bureaux.
+
+% ── SCHÉMA PRINCIPES D'AMÉNAGEMENT ───────────────────────────────────────
+\begin{center}
+\scalebox{0.75}{
+\begin{tikzpicture}[
+  principe/.style={
+    ellipse, minimum width=3cm, minimum height=1.1cm,
+    text width=2.8cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fleche/.style={->, thick, color=nuancePrimary}
+]
+\node[
+  circle, minimum size=2.6cm, align=center,
+  fill=nuancePrimary, draw=nuanceDark, line width=1.5pt,
+  font=\bfseries\small\color{nuanceDark}
+] (c) at (0,0) {Plateaux\\de bureaux};
+\node[principe] (n1) at ( 0,    3.3) {Lisibilité\\des espaces};
+\node[principe] (n2) at ( 3.2,  1.8) {Optimisation\\des circulations};
+\node[principe] (n3) at ( 3.2, -1.8) {Hiérarchie\\fonctionnelle};
+\node[principe] (n4) at ( 0,   -3.3) {Cohérence\\des ambiances};
+\node[principe] (n5) at (-3.2, -1.8) {Flexibilité\\des usages};
+\node[principe] (n6) at (-3.2,  1.8) {Transparence\\visuelle};
+\draw[fleche] (c) -- (n1);
+\draw[fleche] (c) -- (n2);
+\draw[fleche] (c) -- (n3);
+\draw[fleche] (c) -- (n4);
+\draw[fleche] (c) -- (n5);
+\draw[fleche] (c) -- (n6);
+\end{tikzpicture}
+}
+\end{center}
+
+% ── PLANS D'AMÉNAGEMENT ───────────────────────────────────────────────────
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=\textwidth, height=0.45\textheight,
+      keepaspectratio]{BEN GHAZI (1).png}};
+\end{tikzpicture}
+\caption{Plan d'aménagement — Étage 22 (proposition développée)}
+\label{fig:amenagement_22}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.88\textheight, keepaspectratio, page=1]{BG 22 23.pdf}
+\caption{Plan d'aménagement — Étages 22–23 (proposition développée)}
+\label{fig:amenagement_2223}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth, height=0.88\textheight, keepaspectratio, page=1]{BG 24 25.pdf}
+\caption{Plan d'aménagement — Étages 23–24 (proposition développée)}
+\label{fig:amenagement_2425}
+\end{figure}
+
+% =============================================================================
+\newpage
+\section{Analyse critique}
+% =============================================================================
+
+\subsection{Apports personnels}
+
+Ce projet m'a confrontée à une réalité peu abordée à l'école : travailler
+sur des \textbf{plans reçus d'un tiers} — un bureau d'architecture —
+et intervenir en phase d'aménagement intérieur sans avoir participé à
+la conception structurelle. Cette contrainte m'a obligée à \textbf{lire
+et interpréter rigoureusement} des documents techniques existants avant
+d'engager toute proposition.
+
+La dimension du projet — une tour de 25 étages — m'a également initiée
+aux enjeux de \textbf{l'aménagement tertiaire à grande échelle} : répétition
+des niveaux, cohérence entre les étages, gestion des flux verticaux.
+
+\subsection{Contraintes rencontrées et solutions adoptées}
+
+\vspace{0.2cm}
+\begin{tcolorbox}[nuancebox, title={Contraintes \& solutions}]
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{>{\bfseries}p{6cm} p{7.5cm}}
+  \textbf{Contrainte}                   & \textbf{Solution adoptée} \\
+  \hline
+  Plans reçus sans briefing détaillé    & Analyse autonome des plans ·
+                                          identification des potentialités
+                                          et contraintes \\
+  \hline
+  Cohérence entre 3 niveaux différents  & Principes d'aménagement communs
+                                          appliqués à chaque plateau \\
+  \hline
+  Espaces tertiaires — échelle inédite  & Documentation sur les standards
+                                          des espaces de bureaux contemporains \\
+\end{tabular}
+\end{tcolorbox}
+
+\subsection{Évaluation des résultats}
+
+[Complétez ici avec les retours reçus de Madame Anissa — validation des
+plans, corrections demandées, commentaires du client libyen, etc.]
+
+% =============================================================================
+\newpage
+\section{Synthèse du projet}
+% =============================================================================
+
+\begin{center}
+\begin{tikzpicture}[
+  comp/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=4cm, minimum height=1.1cm,
+    text width=3.8cm, align=center,
+    fill=nuancePrimary!20, draw=nuancePrimary, line width=1pt,
+    font=\small\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary}
+]
+
+% Centre
+\node[
+  rectangle, rounded corners=4pt,
+  fill=nuanceDark, draw=nuancePrimary, line width=1.5pt,
+  font=\bfseries\small\color{nuancePrimary},
+  minimum width=4.2cm, minimum height=1.3cm,
+  align=center
+] (c) at (0,0) {Compétences\\développées};
+
+% Blocs
+\node[comp] (a) at (-5.5,  2.2)
+  {\textbf{Lecture de plans}\\Interpréter des docs\\d'un bureau d'archi};
+
+\node[comp] (b) at ( 5.5,  2.2)
+  {\textbf{Aménagement tertiaire}\\Bureaux · Grande échelle\\Cohérence multi-niveaux};
+
+\node[comp] (d) at (-5.5, -2.2)
+  {\textbf{Autonomie}\\Analyse sans briefing\\détaillé};
+
+\node[comp] (e) at ( 5.5, -2.2)
+  {\textbf{Rigueur technique}\\AutoCAD · Standards\\espaces de travail};
+
+% Flèches centre → blocs
+\draw[fl] (c) -- (a);
+\draw[fl] (c) -- (b);
+\draw[fl] (c) -- (d);
+\draw[fl] (c) -- (e);
+
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.5cm}
+Le projet LIBIE représente l'un des projets les plus ambitieux traités
+durant mon stage, tant par son échelle que par sa complexité programmatique.
+Il m'a permis de me confronter à la réalité de l'aménagement tertiaire
+international et de développer une approche méthodique face à des
+documents techniques complexes.

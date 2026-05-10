@@ -1,0 +1,626 @@
+\chapter*{PROJET AGENCE MICROCRÉDE}
+
+\fancyfoot[CE,CO]{\thepage}
+
+% ── BANDEAU D'IDENTITÉ DU PROJET ─────────────────────────────────────────
+\vspace{0.6cm}
+\begin{tcolorbox}[
+  colback=black,
+  colframe=nuancePrimary,
+  arc=5mm,
+  boxrule=2pt,
+  left=15pt, right=15pt,
+  top=15pt, bottom=15pt
+]
+\begin{center}
+  {\color{nuancePrimary}\fontsize{13}{16}\bfseries PROJET N°1}\\[6pt]
+  {\color{white}\fontsize{10}{13}\normalfont
+    Agence~: \textbf{Nuance d’Intérieur} \quad|\quad
+    Projet~: \textbf{MicroCréde Centre-Ville} \quad|\quad
+    Suivi~: \textbf{M.~Aala, Dir.~Moyens Généraux}
+  }
+\end{center}
+\end{tcolorbox}
+\vspace{0.5cm}
+
+% =============================================================================
+\newpage
+\section{Présentation générale du projet}
+\addcontentsline{toc}{section}{Présentation générale du projet}
+% =============================================================================
+
+Ce projet de conception d'un espace de micro-crédit s'inscrit dans le cadre de
+mon stage au sein de l'agence \textbf{Nuance d'Intérieur}, suite à une demande
+réelle formulée par la cliente. Un premier contact avec Monsieur Aala, Directeur
+des Moyens Généraux chargé du suivi du projet, a permis de préciser les attentes
+et les orientations.
+
+L'objectif était de repenser un espace administratif en un lieu \textbf{moderne,
+fonctionnel et accueillant}, en rupture avec l'image traditionnelle des structures
+existantes. Face à un budget maîtrisé, le projet a nécessité une approche à la
+fois créative et stratégique, intégrant des choix optimisés en matière de
+matériaux et de mobilier.
+
+% ── FICHE SIGNALÉTIQUE ───────────────────────────────────────────────────
+\begin{tcolorbox}[
+  nuancebox,
+  title={Fiche signalétique du projet},
+  left=6pt,
+  right=6pt,
+  top=4pt,
+  bottom=4pt
+]
+
+\renewcommand{\arraystretch}{1.1}
+
+\begin{tabular}{@{} l l @{}}
+
+\textbf{\color{nuanceDark}Intitulé} 
+& Aménagement d'une agence de micro-crédit \\
+
+\hline
+
+\textbf{\color{nuanceDark}Agence} 
+& Nuance d'Intérieur \\
+
+\hline
+
+\textbf{\color{nuanceDark}Interlocutrice} 
+& Madame Anissa (fondatrice) \\
+
+\hline
+
+\textbf{\color{nuanceDark}Responsable suivi} 
+& M. Aala — Directeur des Moyens Généraux \\
+
+\hline
+
+\textbf{\color{nuanceDark}Typologie spatiale} 
+& Espace tertiaire — services financiers de proximité \\
+
+\hline
+
+\textbf{\color{nuanceDark}Logiciels utilisés} 
+& AutoCAD · 3DS Max \\
+
+\hline
+
+\textbf{\color{nuanceDark}Livrables produits} 
+& 8 plans techniques · Rendus 3D · Coupes mobilier \\
+
+\end{tabular}
+
+\end{tcolorbox}
+
+% =============================================================================
+\section{Phase de cadrage — Réunion avec Madame Anissa}
+% =============================================================================
+
+\subsection*{Réunion de cadrage}
+
+\begin{tcolorbox}[nuancebox, title={Compte rendu de réunion — Cadrage du projet}]
+
+Une réunion de cadrage avec Madame Anissa a permis de définir les orientations
+conceptuelles et fonctionnelles du projet, en mettant l'accent sur une identité
+spatiale en rupture avec les codes administratifs traditionnels. Le choix des
+matériaux — notamment le bois — ainsi que l'intégration de la charte graphique
+ont constitué des axes majeurs de discussion.
+
+Par la suite, les échanges avec la maîtrise d'ouvrage ont permis d'affiner les
+besoins et d'établir un cahier des charges précis, servant de base à la démarche
+de conception.
+
+\end{tcolorbox}
+
+% =============================================================================
+\section{Synthèse des orientations du projet}
+% =============================================================================
+
+Les réunions de cadrage ont permis de dégager quatre axes fondamentaux :
+
+\begin{center}
+\begin{tikzpicture}[
+  bloc/.style={
+    rectangle, rounded corners=4pt,
+    minimum width=4.5cm, minimum height=1.6cm,
+    text width=4.2cm, align=center,
+    font=\small
+  },
+  fleche/.style={->, thick, color=nuancePrimary}
+]
+  \node[bloc,
+    fill=nuancePrimary, draw=nuanceDark, line width=1pt,
+    font=\bfseries\normalsize, text width=3.8cm,
+    minimum height=1.8cm
+  ] (centre) at (0,0) {Concept\\Agence de Micro-Crédit};
+
+  \node[bloc, fill=nuanceLight, draw=nuancePrimary, line width=1pt]
+    (b1) at (-4.5, 2) {
+      \textbf{\color{nuanceDark}Identité spatiale}\\[3pt]
+      \color{nuanceGray}Rupture avec les codes\\administratifs traditionnels
+    };
+  \node[bloc, fill=nuanceLight, draw=nuancePrimary, line width=1pt]
+    (b2) at ( 4.5, 2) {
+      \textbf{\color{nuanceDark}Matériaux \& ambiance}\\[3pt]
+      \color{nuanceGray}Bois chaleureux · Charte\\graphique intégrée
+    };
+  \node[bloc, fill=nuanceLight, draw=nuancePrimary, line width=1pt]
+    (b3) at (-4.5,-2) {
+      \textbf{\color{nuanceDark}Besoins client}\\[3pt]
+      \color{nuanceGray}Attentes fonctionnelles,\\esthétiques, budgétaires
+    };
+  \node[bloc, fill=nuanceLight, draw=nuancePrimary, line width=1pt]
+    (b4) at ( 4.5,-2) {
+      \textbf{\color{nuanceDark}Synthèse architecturale}\\[3pt]
+      \color{nuanceGray}Cahier des charges\\validé et structuré
+    };
+
+  \draw[fleche] (b1.east) -- (centre.north west);
+  \draw[fleche] (b2.west) -- (centre.north east);
+  \draw[fleche] (b3.east) -- (centre.south west);
+  \draw[fleche] (b4.west) -- (centre.south east);
+\end{tikzpicture}
+\end{center}
+\section{Planche d'ambiance}
+% =============================================================================
+
+La planche d’ambiance définit l’identité visuelle du projet en traduisant le concept en une atmosphère moderne et chaleureuse. Elle a permis de valider les choix esthétiques avec Madame Anissa et sert de référence tout au long de la conception.
+
+% ── LÉGENDE DE LA PLANCHE 
+
+\begin{figure}[H]
+\centering
+
+\includegraphics[width=0.80\textwidth, keepaspectratio]{P AMB 1.png}
+
+\caption{Planche d'ambiance — Agence de micro-crédit}
+\label{fig:ambiance}
+
+\end{figure}
+% =============================================================================
+\section{Phase 2D — Analyse spatiale et zoning}
+% =============================================================================
+
+Afin de mieux comprendre l'organisation de l'espace existant, j'ai collaboré
+avec Wissal, employée de l'agence, qui s'est chargée du tirage du plan. Ce
+support m'a permis de travailler sur une base claire et exploitable, facilitant
+ainsi l'analyse spatiale.
+
+À partir de ce plan, j'ai entamé le \textbf{zoning du projet}, en identifiant
+les différentes zones fonctionnelles et en proposant une répartition cohérente
+des espaces. Cette étape est fondamentale pour appréhender les dimensions, les
+contraintes et les potentialités d'aménagement avant d'engager la conception.
+
+% ── SCHÉMA DU PROCESSUS 2D ───────────────────────────────────────────────
+\vspace{0.4cm}
+\begin{center}
+\begin{tikzpicture}[
+  etape/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3.2cm, minimum height=1.1cm,
+    text width=3cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary, line width=1.5pt}
+]
+  \node[etape] (e1) at (0,0)    {Relevé du plan existant};
+  \node[etape] (e2) at (4.2,0)  {Analyse spatiale};
+  \node[etape] (e3) at (8.4,0)  {Zoning fonctionnel};
+  \node[etape] (e4) at (12.6,0) {Base de conception};
+
+  \draw[fl] (e1) -- (e2);
+  \draw[fl] (e2) -- (e3);
+  \draw[fl] (e3) -- (e4);
+
+  \node[font=\small\color{nuanceGray}, below=4pt of e1] {Tirage par Wissal};
+  \node[font=\small\color{nuanceGray}, below=4pt of e2] {Contraintes + potentialités};
+  \node[font=\small\color{nuanceGray}, below=4pt of e3] {Répartition des espaces};
+  \node[font=\small\color{nuanceGray}, below=4pt of e4] {Vers la phase 3D};
+\end{tikzpicture}
+\end{center}
+\vspace{0.4cm}
+
+\begin{figure}[H]
+\centering
+
+\begin{minipage}[c]{0.42\textwidth}
+
+Après le tirage du plan, j’ai commencé à réaliser plusieurs esquisses afin de mieux comprendre l’espace et d’affiner la conception. Ces croquis m’ont permis d’analyser les proportions, les circulations et les ambiances, pour ensuite proposer des améliorations cohérentes et fonctionnelles au projet.
+
+
+
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.54\textwidth}
+
+\centering
+\begin{tikzpicture}
+\node[
+  draw=nuancePrimary,
+  line width=1.5pt,
+  inner sep=2mm,
+  drop shadow={
+    shadow xshift=2pt,
+    shadow yshift=-2pt,
+    opacity=0.15,
+    fill=nuanceDark
+  }
+]
+{
+\includegraphics[width=\textwidth,height=6cm,keepaspectratio]{E mc.jpeg}
+};
+\end{tikzpicture}
+
+\caption{Esquisse initiale — Zoning de l'agence de micro-crédit}
+\label{fig:carte}
+
+\end{minipage}
+
+\end{figure}
+% =============================================================================
+
+% =============================================================================
+\newpage
+\section{Phase 3D — Rendus de l'agence}
+% =============================================================================
+
+La phase de modélisation 3D a permis de traduire les intentions conceptuelles
+en une représentation spatiale réaliste. Elle a été réalisée à partir du plan
+validé et de la planche d'ambiance, afin d'assurer une cohérence entre
+l'organisation fonctionnelle et l'atmosphère esthétique souhaitée.
+
+Les rendus offrent une visualisation globale de l'espace — volumes, matériaux,
+éclairage et mobilier — et ont facilité la \textbf{validation du projet par
+Madame Anissa} avant d'engager la phase technique.
+\subsection*{Rendus 3D de recherche}
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{81.png}
+  \caption*{Accueil (Proposition 01)}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{2.png}
+  \caption*{Accueil (Proposition 01)}
+\end{minipage}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.3\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{86.png}
+  \caption*{Caisse (Proposition 01)}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{87.png}
+  \caption*{Coffre fort (Proposition 01)}
+\end{minipage}
+\end{figure}
+\subsection*{Rendus finaux du projet d’agence, validés par le client}
+L’agence s’adresse à une clientèle de classe moyenne, porteuse de petits projets ou de besoins essentiels, recourant à des microcrédits adaptés à leur capacité financière.
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.6\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{ACC 1.png}
+  \caption*{Espace d'accueil principal}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.6\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{ééééé.jpeg}
+  \caption*{Vue 3D — Accueil, perspective secondaire}
+\end{minipage}
+\end{figure}
+Le projet privilégie une approche économique, sans viser un rendu haut de gamme, afin de maîtriser le budget de conception et de réalisation de l’agence.
+Alors,Le choix du mobilier s’est orienté vers des éléments simples, accessibles et économiques, favorisant la fonctionnalité tout en assurant une qualité esthétique minimale, tout en s’éloignant de l’image des administrations classiques.
+% ══ PAGE 2 : 2 images empilées (haut / bas) ═════════════════════════════
+\newpage
+L’intégration de touches de vert issues du logo institutionnel assure la cohérence graphique et le respect de la charte visuelle de l’agence. Ce choix renforce l’uniformité de l’identité à travers ses succursales, garantit une lisibilité homogène des supports et valorise l’image de stabilité et de fiabilité de la marque.
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth, height=0.38\textheight, keepaspectratio]{FB.png}
+\caption*{Vue 3D — Phone inbox both}
+\end{figure}
+Le client a souligné la nécessité d’intégrer un phone booth afin d’améliorer le confort acoustique et d’assurer la confidentialité des échanges dans ce type d’espace.
+\vfill
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{caisse.jpeg}
+  \caption*{Vue 3D — Zone caisse}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{coffre.png}
+  \caption*{Vue 3D — Coffre fort}
+\end{minipage}
+\end{figure}
+Le coffre-fort est placé près de la caisse afin de sécuriser les transactions et d’assurer la confidentialité des opérations financières.
+\newpage
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.4\textheight, keepaspectratio]{8.png}
+  \caption*{Vue 3D — Bureau ched d'agence}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{89.png}
+  \caption*{Vue 3D — Bureau chef d'agence adjoint}
+\end{minipage}
+\end{figure}
+Les espaces de bureaux se caractérisent par leur simplicité et un mobilier économique, tout en garantissant une circulation fluide et fonctionnelle.
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{R.png}
+  \caption*{Vue 3D — Salle de réuinion}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{OPPP.png}
+  \caption*{Vue 3D — Open space}
+\end{minipage}
+\end{figure}
+Ces espaces favorisent la collaboration et les échanges quotidiens grâce à un aménagement flexible et proche, qui maintient le confort visuel et acoustique. L’usage de bois clair, de tissu vert et de surfaces neutres crée une atmosphère apaisante et stimulante, propice à la concentration.
+\newpage
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{cuii.jpeg}
+  \caption*{Vue 3D — Bureau ched d'agence}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.4\textwidth}
+  \centering
+  \includegraphics[width=\textwidth, height=0.38\textheight, keepaspectratio]{TT1 (2).png}
+  \caption*{Vue 3D — Salle d'eau}
+\end{minipage}
+\end{figure}
+Dans une agence de travail, les espaces secondaires comme la salle d’eau et la cuisine doivent être conçus de façon compacte et fonctionnelle. Leur objectif est de répondre rapidement aux besoins essentiels sans retenir le personnel. Cette compacité favorise une optimisation des flux et permet aux employés de consacrer leur temps et leur énergie aux espaces principaux, renforçant ainsi la productivité et l’efficacité globale de l’agence.
+% =============================================================================
+\clearpage
+\section{Coordination avec l'atelier de fabrication}
+% =============================================================================
+
+Suite à la validation du rendu 3D par la cliente, une réunion a été organisée
+avec le responsable de l'usine de fabrication de mobilier, en présence de
+Madame Anissa. Lors de cet échange, le rendu final a été présenté afin de
+transmettre fidèlement les intentions de conception.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.65\textwidth]{meet.jpeg}};
+\end{tikzpicture}
+\caption{Consultation des rendus 3D par le responsable de l’usine de mobilier}
+\label{fig:reunion_usine}
+\end{figure}
+Il m'a ensuite été demandé de réaliser des \textbf{coupes techniques du
+mobilier}, dans le but de préciser les détails constructifs et de faciliter
+la compréhension du système de fabrication par l'atelier.
+
+% ── SCHÉMA DE LA CHAÎNE DE VALIDATION ───────────────────────────────────
+\vspace{0.4cm}
+\begin{center}
+\begin{tikzpicture}[
+  node/.style={
+    rectangle, rounded corners=3pt,
+    minimum width=3cm, minimum height=1cm,
+    text width=2.8cm, align=center,
+    fill=nuanceLight, draw=nuancePrimary, line width=1pt,
+    font=\small\bfseries\color{nuanceDark}
+  },
+  fl/.style={->, thick, color=nuancePrimary, line width=1.5pt}
+]
+  \node[node] (n1) at (0,0)    {Validation\\3D client};
+  \node[node] (n2) at (3.8,0)  {Réunion\\atelier};
+  \node[node] (n3) at (7.6,0)  {Coupes\\techniques};
+  \node[node] (n4) at (11.4,0) {Fabrication\\mobilier};
+
+  \draw[fl] (n1)--(n2);
+  \draw[fl] (n2)--(n3);
+  \draw[fl] (n3)--(n4);
+
+  \node[font=\tiny\color{nuanceGray}, below=4pt of n1] {Mme Anissa};
+  \node[font=\tiny\color{nuanceGray}, below=4pt of n2] {Responsable usine};
+  \node[font=\tiny\color{nuanceGray}, below=4pt of n3] {AutoCAD — détails};
+  \node[font=\tiny\color{nuanceGray}, below=4pt of n4] {Exécution};
+\end{tikzpicture}
+\end{center}
+\vspace{0.4cm}
+J’ai réalisé les coupes techniques des deux meubles ainsi que leur modélisation 3D, puis j’ai complété le travail par l’élaboration de fiches techniques détaillées à l’aide d’un site de génération spécialisé.
+
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=\textwidth]{TT2.png}};
+\end{tikzpicture}
+\caption{Planche technique — Bureau d'accueil}
+\label{fig:ftech_bureau}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=\textwidth]{TT1.png}};
+\end{tikzpicture}
+\caption{Planche technique — Bureau de salle de réunion}
+\label{fig:ftech_bureau}
+\end{figure}
+% =============================================================================
+\clearpage
+\section{Phase 2D — Plans techniques}
+% =============================================================================
+Les plans techniques ont été élaborés sous AutoCAD dans le cadre d’un travail de conception et de développement du projet, en collaboration avec Madame Anissa, qui a assuré un accompagnement et une validation progressive de chaque étape. Suite à ses remarques et directives, des ajustements ont été apportés selon une logique fonctionnelle et architecturale. Les corrections techniques ont ensuite été finalisées avec l’employée Ameni afin d’assurer la cohérence et la conformité de l’ensemble des documents. Enfin, le tout a été regroupé dans un dossier technique complet destiné à l’équipe de construction pour l’exécution du projet.
+\begin{tcolorbox}[infoline]
+\small
+\textbf{8 plans techniques réalisés sous AutoCAD :}\quad
+Plan existant · Plan d'aménagement · Plan maçonnerie · Plan éclairage · 
+Plan faux plafond · Élévations · calpinage· Plan d'électricité
+\end{tcolorbox}
+
+\vspace{0.5cm}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+  \node[draw=nuancePrimary, line width=2.5pt, inner sep=3mm]
+    {\includegraphics[width=0.65\textwidth]{MICRO (1).pdf}};
+\end{tikzpicture}
+\caption{Page de garde de le dossier technique}
+\label{fig:page de garde}
+\end{figure}
+J’ai également réalisé la page de garde du dossier de projet, en veillant à une mise en page soignée et professionnelle, en cohérence avec l’identité graphique et l’ensemble du dossier technique.
+% Plans 1 à 8 — remplacez les noms de fichiers par les vôtres si besoin
+\Needspace{15\baselineskip}
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{2M.png}
+\caption{Plan maçonnerie}
+\label{fig:plan2}
+\end{figure}
+\newpage
+Le choix du vert pour les parois a été retenu afin de renforcer la transparence et d’apporter une meilleure clarté visuelle à l’espace.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{333.pdf}
+\caption{Plan maçonnerie}
+\label{fig:plan3}
+\end{figure}
+\begin{figure}[H]
+\centering
+
+\textit{Le projet s’organise en deux zones : une zone publique regroupant l’accueil, le phone booth et le bureau administratif, et une zone privée dédiée au travail du personnel dans un environnement calme et confidentiel.}\\[6pt]
+
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{3 AMNG.pdf}
+
+\caption{Plan d'aménagement}
+\label{fig:plan2}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{OM.png}
+\caption{Plan implantation prises}
+\label{fig:plan4}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{3M.png}
+\caption{Plan éclairage}
+\label{fig:plan4}
+\end{figure}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{4M.png}
+\caption{Plan faux plafond}
+\label{fig:plan5}
+\end{figure}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{5M.png}
+\caption{Coupes élévation faux plafond}
+\label{fig:coupes}
+\end{figure}
+
+
+
+
+
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{OM1.png}
+\caption{Plan calpinage}
+\label{fig:plan7}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{CC-.pdf}
+\caption{Plan axe d'évacuation et coupes salle de bain }
+\label{fig:plan7}
+\end{figure}
+% ── 8ᵉ PLAN : ajoutez votre fichier ici ──────────────────────────────────
+% \begin{figure}[H]
+% \centering
+% \begin{tikzpicture}
+%   \node (img) at (0,0)
+%     {\includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio,page=1]{888.pdf}};
+%   \node[draw=nuancePrimary, line width=2pt, fit=(img), inner sep=2mm] {};
+% \end{tikzpicture}
+% \caption{[Intitulé du 8ᵉ plan]}
+% \label{fig:plan8}
+% \end{figure}
+
+% =============================================================================
+\clearpage
+\section{Analyse critique}
+
+\subsection{Apports personnels}
+\vspace{-6pt}
+Ce projet m'a permis de mobiliser de manière concrète les compétences acquises
+à l'\textsc{essted}, notamment en dessin technique sous AutoCAD et en
+modélisation 3D sous 3DS Max. La production de huit plans techniques coordonnés
+a renforcé ma rigueur dans la gestion documentaire et ma capacité à maintenir
+la cohérence entre les différentes pièces graphiques.
+La réunion avec le fabricant de mobilier a été enrichissante,
+m'initiant à la coordination entre conception et exécution.
+
+\vspace{-2pt}
+\subsection{Contraintes rencontrées et solutions adoptées}
+\vspace{-4pt}
+\begin{tcolorbox}[nuancebox, title={Contraintes \& solutions}, top=2pt, bottom=2pt]
+\renewcommand{\arraystretch}{1.05}
+\small
+\begin{tabular}{>{\bfseries}p{7cm} p{7cm}}
+Contrainte & Solution adoptée \\
+\hline
+Budget maîtrisé imposé par le client
+& Sélection de matériaux alternatifs à rapport qualité/prix optimisé \\
+\hline
+Confidentialité des échanges
+& Bureaux semi-fermés et box acoustiques isolés \\
+\hline
+Présence de poutres empêchant un faux plafond modulable
+& Faux plafond fragmenté avec éclairage intégré / suspendu adapté \\
+\end{tabular}
+\end{tcolorbox}
+
+\vspace{-2pt}
+\subsection{Évaluation des résultats}
+\vspace{-6pt}
+Le projet a été validé par Madame Anissa avec des retours positifs.
+Quelques ajustements sur l'éclairage et les finitions ont été apportés,
+aboutissant à un résultat conforme aux objectifs fixés.
+
+\vspace{2pt}
+\section{Synthèse du projet}
+\vspace{-6pt}
+Ce premier projet a constitué une expérience professionnelle complète, de l'analyse initiale jusqu'à la coordination avec le fabricant de mobilier.
+Il m'a confrontée aux réalités d'un budget contraint, m'amenant à développer des solutions créatives et techniques adaptées aux contraintes du terrain.
+

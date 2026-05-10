@@ -1,0 +1,67 @@
+% ============================================================
+%  som.tex — Sommaire manuel (page unique, sans numéros)
+%  Inclus via \include{som} dans le document principal
+% ============================================================
+
+\newpage
+\thispagestyle{empty}
+\setcounter{page}{3} 
+\thispagestyle{plain}
+% ── Commandes locales ────────────────────────────────────────
+\newcommand{\dotline}{%
+  \leavevmode\xleaders\hbox to 6pt{\hfil.\hfil}\hfill\kern0pt}
+
+% Partie (niveau 1) — sans ligne jaune
+\newcommand{\partietoc}[1]{%
+  \vspace{6pt}%
+  {\color{nuanceDark}\bfseries\large #1\dotline}\\[4pt]}
+
+% Section (niveau 2)
+\newcommand{\sectiontoc}[1]{%
+  \vspace{2pt}%
+  \hspace{1.4em}{\color{nuanceDark}\bfseries #1\dotline}\\}
+
+% Sous-section (niveau 3)
+\newcommand{\ssectiontoc}[1]{%
+  \hspace{3em}{\color{nuanceGray}\itshape\small #1\dotline}\\}
+
+% ── Titre ────────────────────────────────────────────────────
+\begin{center}
+  {\color{nuanceDark}\fontsize{16}{20}\selectfont\bfseries S~O~M~M~A~I~R~E}
+\end{center}
+\vspace{6pt}
+
+% ── PARTIE I ─────────────────────────────────────────────────
+\partietoc{I. \quad Présentation de l'organisme}
+
+% ── PARTIE II ────────────────────────────────────────────────
+\partietoc{II. \quad Mission confiée}
+
+\sectiontoc{II.1 \quad Agence microcrédit Centre-ville}
+\ssectiontoc{Programme et contraintes}
+\ssectiontoc{Parti architectural}
+\ssectiontoc{Planches et rendus}
+
+\sectiontoc{II.2 \quad Agence microcrédit Le Kram}
+\ssectiontoc{Programme et contraintes}
+\ssectiontoc{Parti architectural}
+\ssectiontoc{Planches et rendus}
+
+\sectiontoc{II.3 \quad Appartement La Soukra}
+\ssectiontoc{Analyse de l'existant}
+\ssectiontoc{Proposition d'aménagement}
+\ssectiontoc{Matériaux et finitions}
+
+\sectiontoc{II.4 \quad Appartement témoin Zazis}
+\ssectiontoc{Analyse de l'existant}
+\ssectiontoc{Proposition d'aménagement}
+\ssectiontoc{Matériaux et finitions}
+
+\sectiontoc{II.5 \quad Visite}
+\ssectiontoc{Objectifs et déroulement}
+\ssectiontoc{Observations et compte rendu}
+
+% ── PARTIE III ───────────────────────────────────────────────
+\partietoc{III. \quad Bilan et conclusion}
+
+\newpage
